@@ -39,9 +39,9 @@
 
 #### Outcome and change
 **Practical result:**  Normal transaction fails. Shady deal succeeds.
-**Before to after:**  
-**Character interpretation:**  
-**Relationship effect:**  
+**Before to after:**  No permit to granary permit
+**Character interpretation:**  He is one step closer to accomplishing his plan
+**Relationship effect:**  There is a small amount of begrudging respect from Shim
 **Next consequence:**
 
 #### Reader knowledge and continuity
@@ -54,6 +54,8 @@
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
+2. Shim Estate | Granary Permits | Dan is common born | Agree to dispose of Shim heir
+3. Snowdrop Garden | 
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
