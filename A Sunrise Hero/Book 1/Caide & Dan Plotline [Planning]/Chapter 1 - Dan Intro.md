@@ -26,9 +26,9 @@
 **Starting situation:**  Granted entry, but feels unwelcome in the Shim Estate, served tea and moon cakes fit for commoners
 **Trigger:**  Rebuked by the Minister
 **First approach:**  Offer up a legitimate transaction
-**Complication:**  Minister Shim doesn’t trust the words 
-**Response:**  
-**Turning point:**
+**Complication:**  Minister Shim doesn’t trust the words of a commoner
+**Response:**  Reveals that he knows Minister Shim’s son is in prison
+**Turning point:** Minister Shim begrudgingly agrees (will bite Dan in the ass later)
 
 #### Decision and action
 **Options the character perceives:**  
