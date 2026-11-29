@@ -42,10 +42,10 @@
 **Before to after:**  No permit to granary permit
 **Character interpretation:**  He is one step closer to accomplishing his plan
 **Relationship effect:**  There is a small amount of begrudging respect from Shim
-**Next consequence:**
+**Next consequence:** Dan secures the permits, now he must build the granaries. 
 
 #### Reader knowledge and continuity
-**What the reader must understand:**  
+**What the reader must understand:**  Dan’s character, the dynamic between him and his father, and his common-born status. We hint here that the nobilit
 **What the POV character knows or misunderstands:**  
 **What remains concealed and why the concealment is fair:**  
 **Earlier setup paid off:**  
