@@ -45,9 +45,9 @@
 **Next consequence:** Dan secures the permits, now he must build the granaries. 
 
 #### Reader knowledge and continuity
-**What the reader must understand:**  Dan’s character, the dynamic between him and his father, and his common-born status. We hint here that the nobilit
-**What the POV character knows or misunderstands:**  
-**What remains concealed and why the concealment is fair:**  
+**What the reader must understand:**  Dan’s character, the dynamic between him and his father, and his common-born status. We hint here that the nobility immensely value noble birth.
+**What the POV character knows or misunderstands:**  Meroun is at risk of starvation, and he thinks only he recognizes this. 
+**What remains concealed and why the concealment is fair:**  How Dan intends to hold up his end of the bargain.
 **Earlier setup paid off:**  
 **Later event prepared:**  
 **Relevant worldbuilding or magic rules:**
