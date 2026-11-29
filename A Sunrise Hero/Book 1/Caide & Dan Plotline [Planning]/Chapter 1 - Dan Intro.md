@@ -38,7 +38,7 @@
 **If the chapter breaks before this is completed, where it continues:**
 
 #### Outcome and change
-**Practical result:**  
+**Practical result:**  Normal transaction fails. Shady deal succeeds.
 **Before to after:**  
 **Character interpretation:**  
 **Relationship effect:**  
