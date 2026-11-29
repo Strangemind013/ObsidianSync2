@@ -14,11 +14,11 @@
 **Stakes:** Food shortage, Father’s love
 
 #### Dramatic question
-**Question driving the chapter:**  Will Dan be able to secure permits for new granaries / permission to use existing ones?
-**Answer or meaningful progress provided:** Yes, through insight and shrewdness
+**Question driving the chapter:**  Will Dan be able to secure permits for new granaries / permission to use existing ones? Does Vidal see him as a son or as an employee?
+**Answer or meaningful progress provided:** Yes, through insight and shrewdness. Still in doubt about heirship.
 
 #### Opposition and tension
-**External resistance:**  
+**External resistance:**  Minister Shim
 **What the opposing character wants:**  
 **Internal pressure or competing desire:**
 
