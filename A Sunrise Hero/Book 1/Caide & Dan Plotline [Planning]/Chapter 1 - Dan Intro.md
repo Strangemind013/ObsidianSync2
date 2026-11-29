@@ -1,6 +1,6 @@
 **Chapter number and working title:** Chapter 1 - Dan Intro  
 **POV:**  Dan
-**Time and location:**  
+**Time and location:**  Meroun, 
 **Essential characters:**  
 **Approximate word budget:**
 
