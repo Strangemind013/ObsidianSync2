@@ -23,10 +23,10 @@
 **Internal pressure or competing desire:** Doesn’t want to overplay his hand / offend the Minister
 
 #### Causal sequence
-**Starting situation:**  Granted entry, but feels unwelcome in the Shim Estate
+**Starting situation:**  Granted entry, but feels unwelcome in the Shim Estate, served tea and moon cakes fit for commoners
 **Trigger:**  Rebuked by the Minister
-**First approach:**  
-**Complication:**  
+**First approach:**  Offer up a legitimate transaction
+**Complication:**  Minister Shim doesn’t trust the words 
 **Response:**  
 **Turning point:**
 
