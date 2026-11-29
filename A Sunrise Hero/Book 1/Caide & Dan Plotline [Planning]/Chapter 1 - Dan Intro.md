@@ -19,8 +19,8 @@
 
 #### Opposition and tension
 **External resistance:**  Minister Shim
-**What the opposing character wants:**  
-**Internal pressure or competing desire:**
+**What the opposing character wants:** To not give in to Dan’s request, get something out of the deal
+**Internal pressure or competing desire:** Doesn’t want to overplay his hand / offend the Minister
 
 #### Causal sequence
 **Starting situation:**  
