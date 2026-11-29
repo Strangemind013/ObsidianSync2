@@ -18,7 +18,7 @@ Approved names for the story, including established character names and names re
 - **Tenra**
 - **Osena**
 - **Nameri**
-- **Resha**
+- **Reshina**
 - **Sohma**
 - **Dohra**
 - **Taoren**

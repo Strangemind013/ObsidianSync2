@@ -1,16 +1,16 @@
 **Chapter number and working title:** Chapter 1 - Dan Intro  
 **POV:**  Dan
 **Time and location:**  Meroun, 
-**Essential characters:**  
-**Approximate word budget:**
+**Essential characters:**  Dan, 
+**Approximate word budget:** 2800
 
 #### Purpose
-**Main contribution to the book:**  
-**What would be lost if this chapter were removed:**
+**Main contribution to the book:**  Connect the reader to Dan
+**What would be lost if this chapter were removed:** Sympathy and engagement
 
 #### Character motivation
-**Immediate goal:**  
-**Underlying motive:**  
+**Immediate goal:**  Secure granaries for his incoming import
+**Underlying motive:**  Spare the city from starvation, earn his father’s respect
 **Stakes:**
 
 #### Dramatic question
