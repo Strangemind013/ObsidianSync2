@@ -1,7 +1,7 @@
 **Chapter number and working title:** Chapter 1 - Dan Intro  
 **POV:**  Dan
 **Time and location:**  Meroun, Shim Estate, Snowdrop Garden
-**Essential characters:**  Dan, Minister Shim, Princess
+**Essential characters:**  Dan, Minister Shim, Ruha Iraga (Unnamed)
 **Approximate word budget:** 2800
 
 #### Purpose

@@ -1,5 +1,7 @@
 Approved names for the story, including established character names and names reserved for future use. Names suggested but not selected are not included.
 
+**Updating this list:** Update this note whenever a name or revised spelling is approved. Keep unselected suggestions out of the approved lists.
+
 #### Naming style
 **Given names:** A broad, readable fantasy style; they do not need to sound specifically East Asian.  
 **Surnames:** Subtle Korean, Japanese, and Chinese influences, adapted to fit the setting.  
@@ -10,7 +12,7 @@ Approved names for the story, including established character names and names re
 | Surname | Established full names | Family |
 | --- | --- | --- |
 | **Asora** | **Dan Asora**, **Vidal Asora** | Dan and his adoptive father, Minister Vidal Asora. |
-| **Iraga** | **Sol Iraga**, **Tahan Iraga** | Sol and his father, Tahan. |
+| **Iraga** | **Sol Iraga**, **Tahan Iraga**, **Ruha Iraga** | Sol and his father, Tahan; Princess Ruha, the young king's older sister and Dan's secret paramour. |
 
 #### Approved surnames available for use
 - **Kohdan**
