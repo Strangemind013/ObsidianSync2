@@ -23,8 +23,8 @@
 **Internal pressure or competing desire:** Doesn’t want to overplay his hand / offend the Minister
 
 #### Causal sequence
-**Starting situation:**  
-**Trigger:**  
+**Starting situation:**  Granted entry, but unwelcome in the Shim Estate
+**Trigger:**  Rebuked by the Minister
 **First approach:**  
 **Complication:**  
 **Response:**  
