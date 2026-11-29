@@ -14,8 +14,8 @@
 **Stakes:** Food shortage, Father’s love
 
 #### Dramatic question
-**Question driving the chapter:**  
-**Answer or meaningful progress provided:**
+**Question driving the chapter:**  Will Dan be able to secure permits for new granaries / permission to use existing ones?
+**Answer or meaningful progress provided:** Yes, through insight and shrewdness
 
 #### Opposition and tension
 **External resistance:**  
