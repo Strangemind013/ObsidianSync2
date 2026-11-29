@@ -34,7 +34,7 @@
 **Options the character perceives:**  Offer a legitimate transaction or strongarm with personal issue
 **Cost or risk of each option:**  Risk either overstepping his authority, or risk offending a powerful Minister
 **Decision:**  Forced to strongarm the minister under the guise of being helpful (I am but a humble servant)
-**Action taken:**  Agree to eliminate his embarrassing son
+**Action taken:**  Agree to eliminate his embarrassing son (Murder for some granary permits? Hardly a fair trade, no?)
 **If the chapter breaks before this is completed, where it continues:**
 
 #### Outcome and change
