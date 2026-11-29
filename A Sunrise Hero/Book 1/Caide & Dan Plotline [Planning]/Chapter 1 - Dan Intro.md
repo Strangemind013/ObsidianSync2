@@ -1,7 +1,7 @@
 **Chapter number and working title:** Chapter 1 - Dan Intro  
 **POV:**  Dan
-**Time and location:**  Meroun, 
-**Essential characters:**  Dan, 
+**Time and location:**  Meroun, Shim Estate, Snowdrop Garden
+**Essential characters:**  Dan, Minister Shim, Princess
 **Approximate word budget:** 2800
 
 #### Purpose
@@ -11,7 +11,7 @@
 #### Character motivation
 **Immediate goal:**  Secure granaries for his incoming import
 **Underlying motive:**  Spare the city from starvation, earn his father’s respect
-**Stakes:**
+**Stakes:** Food shortage, Father’s love
 
 #### Dramatic question
 **Question driving the chapter:**  
