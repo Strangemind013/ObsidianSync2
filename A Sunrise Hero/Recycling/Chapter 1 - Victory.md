@@ -1,7 +1,7 @@
 What is Dan’s victory? 
 
-- Preparing for The Cardinal’s birthday party
-- Daily life, just the Cardinal’s steward. Friendly with the help
+- Preparing for Vidal Asora’s birthday party
+- Daily life, just Vidal Asora’s steward. Friendly with the help
 - **What is Dan’s Victory?**
 - Dan’s victory is defeating every crime syndicate in town and coming out on top
 - Tying up lose ends in a ‘small council’ meeting. One thing of note is something that he needs to negotiate, which leads to the next chapter. **What could this be?**

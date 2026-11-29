@@ -41,7 +41,7 @@ Each plan links back to its source, follows the same template, and finishes with
 | Epilogue | [[31 - Epilogue - Miero Wakes Up]] | Miero (provisional) | 1,000 |
 
 #### Decisions carried through
-- Cardinale is **Minister of Works**, raised to prominence through Dan's work. Dan's grain purchase is privately funded and sincerely intended to protect Meroun and win credit for his father. The proposed accusation is exceeding delegated authority, not stealing public funds.
+- Vidal Asora is **Minister of Works**, raised to prominence through Dan's work. Dan's grain purchase is privately funded and sincerely intended to protect Meroun and win credit for his father. The proposed accusation is exceeding delegated authority, not stealing public funds.
 - Dan's pay and legitimate private earnings explain his savings. Grain and Caide's payment leave him cash-poor; demotion removes income and privileges without magically erasing his grain asset.
 - Caide chooses to arrange the ambush that coerces Dan into funding the prosthesis. There is no ledger theft or external blackmailer removing his accountability.
 - Sweet-tooth's chapter ends with recruitment. The home visit, mother's death, and family confrontation are cut from this plan.
@@ -74,12 +74,12 @@ Sweet-tooth and Harum follow the established direction. The others are reviewabl
 Sol keeps Chapter 15 so the new alliance receives his perspective. Caide keeps Chapter 19 so the mixture of gratitude and wounded pride can motivate his jade choice without relying entirely on readers guessing from outside.
 
 #### Resolve before drafting the affected chapters
-1. **Introduction and demotion — Chapters 1–3:** choose the exact storage/clearance problem and the unauthorized commitment Cardinale can punish. These should be the same transaction viewed differently.
+1. **Introduction and demotion — Chapters 1–3:** choose the exact storage/clearance problem and the unauthorized commitment Vidal Asora can punish. These should be the same transaction viewed differently.
 2. **Firebreak cost — Chapters 8–10:** choose the merchant leverage, the coat material, Duck's injury, and the mechanism for claiming shelter and rebuilding help.
 3. **Prison discovery and bargain — Chapter 20:** establish when the pain mechanism becomes known, what prevention or warnings are attempted, why escape is already unavoidable, and what actionable information Grin gains. The prison bargain is a proposed on-page scene supplying a missing causal link.
 4. **Jade and fitting — Chapters 20–24:** choose whether the new jade is salvaged or newly acquired, when the arm is fitted, why its magical lock was not disclosed, and how Caide learns removal is permanent.
 5. **Wedding — Chapter 21:** resolve injury consent under the latest uninformed-princess version. Confirm seven pardons rather than the old note's six and define the seasonal delay.
-6. **Execution — Chapter 22:** cross-check Hidar's own strand and make Cardinale's actual death explicit. Tahan's death must register as a loss of Meroun's strongest public source of hope.
+6. **Execution — Chapter 22:** cross-check Hidar's own strand and make Vidal Asora's actual death explicit. Tahan's death must register as a loss of Meroun's strongest public source of hope.
 7. **Sacrifice — Chapter 24:** specify the immediate person or necessary action Caide can help only by surrendering the arm. That gives his choice a concrete beneficiary.
 8. **Final spell — Chapters 26–27:** explain Seyla's light shortage despite Light creating light, and specify Caide's focus, inscription, range, and separate spell steps within the three-Word rule.
 9. **Larger ending — Chapter 28 and epilogue:** define the dragon's role, Grin's immediate fate, the additional Faceless, and the result of Hira's experiment. These notes intentionally remain incomplete rather than inventing those answers.

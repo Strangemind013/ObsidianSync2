@@ -32,7 +32,7 @@
 **First approach:** He argues that they move houses, not the Summer God's fire.  
 **Complication:** Toleration still leaves them unable to equip men or compensate owners.  
 **Response:** He pressures a merchant using known irregularities; the merchant points to Dan's own signatures.  
-**Turning point:** Dan shifts to mutual benefit, Cardinale's public credit, and a capped written commitment.
+**Turning point:** Dan shifts to mutual benefit, Vidal Asora's public credit, and a capped written commitment.
 
 #### Decision and action
 **Options the character perceives:** Proceed without safeguards, ask his father, or negotiate obligations himself.  
@@ -53,7 +53,7 @@
 **What the POV character knows or misunderstands:** Dan knows compensation cannot undo losing a home.  
 **What remains concealed and why the concealment is fair:** The deal should be legible to readers; no concealed unlimited funding solution.  
 **Earlier setup paid off:** Chapter 1's administrative skill now works without reliable authority.  
-**Later event prepared:** Displaced residents, public goodwill, and Cardinale benefiting from Dan's initiative.  
+**Later event prepared:** Displaced residents, public goodwill, and Vidal Asora benefiting from Dan's initiative.  
 **Relevant worldbuilding or magic rules:** Tools: hooks, ropes, axes, sledges, carts. Coats require a chosen material and stable inscriptions; Caide reinforces them secretly.
 
 #### Scene list

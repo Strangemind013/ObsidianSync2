@@ -15,7 +15,7 @@
 #### Character motivation
 **Immediate goal:** Secure lawful storage or clearance for grain already bought with his own savings.  
 **Underlying motive:** Protect Meroun and deliver a public success in his father's name.  
-**Stakes:** His savings, grain spoilage or seizure, and his standing with Cardinale.
+**Stakes:** His savings, grain spoilage or seizure, and his standing with Vidal Asora.
 
 #### Dramatic question
 **Question driving the chapter:** Can Dan turn foresight into a workable food reserve?  
@@ -31,7 +31,7 @@
 **Trigger:** The official threatens to block the arrangement.  
 **First approach:** Dan presents evidence of an approaching shortage and a practical plan.  
 **Complication:** The official challenges his authority and common-born standing.  
-**Response:** Dan uses Cardinale's delegated name and offers Cardinale the public credit.  
+**Response:** Dan uses Vidal Asora's delegated name and offers Vidal Asora the public credit.  
 **Turning point:** The concession is granted, but Dan's unauthorized commitment is recorded or reported.
 
 #### Decision and action
@@ -46,22 +46,22 @@
 **Before to after:** Capable representative → capable representative who has overreached.  
 **Character interpretation:** Dan reads access, pay, and responsibility as evidence that his father values him as a future son.  
 **Relationship effect:** The princess sees his hope; the official now has grounds to complain.  
-**Next consequence:** Cardinale can punish the method while benefiting from the result.
+**Next consequence:** Vidal Asora can punish the method while benefiting from the result.
 
 #### Reader knowledge and continuity
-**What the reader must understand:** The money is legitimate private earnings; the intended beneficiary of public credit is Cardinale.  
+**What the reader must understand:** The money is legitimate private earnings; the intended beneficiary of public credit is Vidal Asora.  
 **What the POV character knows or misunderstands:** Dan recognizes his own ingenuity but mistakes usefulness for promised belonging.  
 **What remains concealed and why the concealment is fair:** The lover's royal identity can remain unrevealed because Dan's scene concerns intimacy and status; avoid conspicuously evasive thoughts.  
 **Earlier setup paid off:** Establishes the grain investment rather than paying off an earlier scene.  
 **Later event prepared:** Demotion, depleted cash after Caide's demand, the grain surrender, and the father's later reward.  
-**Relevant worldbuilding or magic rules:** House of Growth handles agriculture/finance; Cardinale heads Works. Their overlapping interests create jurisdictional friction.
+**Relevant worldbuilding or magic rules:** House of Growth handles agriculture/finance; Vidal Asora heads Works. Their overlapping interests create jurisdictional friction.
 
 #### Scene list
 1. **Location:** Official's office | **Objective:** Secure storage or clearance | **Resistance:** Jurisdiction and doubts about Dan's standing | **Outcome:** Agreement obtained with a reportable overreach.
 2. **Location:** Snowdrop Garden | **Objective:** Share the success and seek reassurance | **Resistance:** His uncertain future and their unequal status | **Outcome:** Dan recommits to earning his father's recognition.
 
 #### Closing beat
-**Final action, exchange, image, discovery, or unresolved development:** Dan imagines Cardinale receiving credit and finally seeing him as a son.
+**Final action, exchange, image, discovery, or unresolved development:** Dan imagines Vidal Asora receiving credit and finally seeing him as a son.
 
 #### One sentence summary
 Because he foresees a shortage, Dan commits his savings to grain and pushes an official into cooperating, gaining a reserve while giving his father grounds to accuse him of overstepping.

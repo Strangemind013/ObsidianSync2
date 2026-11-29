@@ -1,4 +1,4 @@
-- On his first POV chapter, Dan seems like a man of humble station, friendly with the servants, easily approached. Just the Cardinal’s steward. Midway through it’s revealed in a “small council meeting” with the four lieutenants that he’s calling the shots. They discuss the Cardinal’s upcoming name-day, and the “housewarming party” of the newly-constructed manor at Canopy Hill. 
+- On his first POV chapter, Dan seems like a man of humble station, friendly with the servants, easily approached. Just Vidal Asora’s steward. Midway through it’s revealed in a “small council meeting” with the four lieutenants that he’s calling the shots. They discuss Vidal Asora’s upcoming name-day, and the “housewarming party” of the newly-constructed manor at Canopy Hill. 
 
 - Gets exiled by the second POV chapter, preferably.
 

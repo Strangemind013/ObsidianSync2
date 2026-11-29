@@ -198,7 +198,7 @@ We refined the document from generic “adoption papers” into something establ
 
 Dan forged it earlier as a contingency against his father dying while genuine recognition was still being withheld.
 
-After Cardinale's death, influential nobles accept it without close investigation because they want continuity during the crisis.
+After Vidal Asora's death, influential nobles accept it without close investigation because they want continuity during the crisis.
 
 The useful distinction is that **recognition as heir enables the political transition; it doesn't automatically make a government office hereditary**. The other nobles support his installation.
 

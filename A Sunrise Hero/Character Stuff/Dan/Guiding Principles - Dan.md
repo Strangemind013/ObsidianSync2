@@ -4,17 +4,17 @@
 
 **DESIGNING PRINCIPLE:**  The story of a man refusing to turn evil while holding on to power in a cutthroat environment.
 
-**DRAMATIC TENSION:** His gratitude towards his adoptive father blinds him to his 
+**DRAMATIC TENSION:** His gratitude towards his adoptive father blinds him to his abuse.
 
 **DAN'S ARC:** Delusion > Awakening > Responsibility
 
 **Ghost:** As an orphan, he equates his worth to his adoptive father’s approval.
 
-**Lie:** He should remain a servant of the Cardinal to show his gratitude.
+**Lie:** He should remain a servant of Vidal Asora to show his gratitude.
 
 **Truth:** He is a capable and sympathetic leader and should embrace leadership.
 
-**Want:** To get back in the Cardinal's good graces and make him nobility.
+**Want:** To get back in Vidal Asora's good graces and make him nobility.
 
 **Need:** To act on his ambition and take ownership of his choices.
 
@@ -29,13 +29,13 @@
 - - -
 # **Plot Points**
 
-- Show his status quo as Haera clan’s adopted son (Secret leader)
+- Show his status quo as Asora clan’s adopted son (Secret leader)
 - Exile comes unexpected, swift and unforgiving
 - Assess and regroup
 - Form Smokesons
 - Make political / economic moves (to maintain Smokeson operations, prevent starvation of Meroun)
 - **Subplot:** secret romance with princess
 - ???
-- Conflict with Bene comes to a head when it’s revealed that the nobles plan to abandon the common people and save themselves (They find a religious/justifiable reason for it)
-- Dan strikes a deal with Grin to eliminate city’s most powerful, including Bene
-- He becomes head of the Haera clan
+- Conflict with Vidal Asora comes to a head when it’s revealed that the nobles plan to abandon the common people and save themselves (They find a religious/justifiable reason for it)
+- Dan strikes a deal with Grin to eliminate city’s most powerful, including Vidal Asora
+- He becomes head of the Asora clan

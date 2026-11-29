@@ -4,8 +4,8 @@
 
 **Chapter number and working title:** Chapter 3 — An Impossible Assignment  
 **POV:** Dan.  
-**Time and location:** Cardinale's household or Works offices, then the Fool's Mug.  
-**Essential characters:** Dan, Minister Cardinale, household senior staff.  
+**Time and location:** Vidal Asora's household or Works offices, then the Fool's Mug.  
+**Essential characters:** Dan, Minister Vidal Asora, household senior staff.  
 **Approximate word budget:** 2,600 words, provisional; the whole-book allocation is not fixed.
 
 #### Purpose
@@ -14,7 +14,7 @@
 
 #### Character motivation
 **Immediate goal:** Defend his grain arrangement and retain his father's confidence.  
-**Underlying motive:** Prove that everything he has done serves Cardinale.  
+**Underlying motive:** Prove that everything he has done serves Vidal Asora.  
 **Stakes:** Income, residence, influence, and the recognition Dan hopes to earn.
 
 #### Dramatic question
@@ -22,7 +22,7 @@
 **Answer or meaningful progress provided:** No; his father redefines initiative as insubordination.
 
 #### Opposition and tension
-**External resistance:** Cardinale controls the meeting, the household, and Dan's delegated authority.  
+**External resistance:** Vidal Asora controls the meeting, the household, and Dan's delegated authority.  
 **What the opposing character wants:** Reassert control and make Dan's independence costly.  
 **Internal pressure or competing desire:** Dan cannot easily condemn the man whose approval defines his worth.
 
@@ -32,7 +32,7 @@
 **First approach:** He explains the grain plan and its intended credit.  
 **Complication:** His father treats the unauthorized commitment as disloyal overreach.  
 **Response:** Dan seeks private reassurance after the public demotion.  
-**Turning point:** Cardinale leaves him the summer-fire assignment and the inadequate pub.
+**Turning point:** Vidal Asora leaves him the summer-fire assignment and the inadequate pub.
 
 #### Decision and action
 **Options the character perceives:** Defy the accusation, abandon service, or accept the assignment.  
@@ -49,7 +49,7 @@
 **Next consequence:** Cash tied up in grain and Caide's payment leaves little room to maneuver.
 
 #### Reader knowledge and continuity
-**What the reader must understand:** Dan helped raise Cardinale from a middling noble to Minister of Works.  
+**What the reader must understand:** Dan helped raise Vidal Asora from a middling noble to Minister of Works.  
 **What the POV character knows or misunderstands:** Dan knows the punishment is unfair but still assumes loyalty can repair it.  
 **What remains concealed and why the concealment is fair:** The father's absolute refusal to accept a common-born heir need not be stated yet; his behavior must support the later revelation.  
 **Earlier setup paid off:** Chapter 1's overreach; Chapter 2's expense.  
@@ -57,7 +57,7 @@
 **Relevant worldbuilding or magic rules:** Removal of delegated authority differs from confiscation of Dan's private grain.
 
 #### Scene list
-1. **Location:** Public meeting | **Objective:** Defend his conduct | **Resistance:** Cardinale controls the accusation | **Outcome:** Demotion announced.
+1. **Location:** Public meeting | **Objective:** Defend his conduct | **Resistance:** Vidal Asora controls the accusation | **Outcome:** Demotion announced.
 2. **Location:** Private exchange and departure | **Objective:** Recover reassurance | **Resistance:** Conditional affection and no real concession | **Outcome:** Dan accepts the fire assignment.
 
 #### Closing beat

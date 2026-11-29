@@ -8,7 +8,7 @@ Once there was a man named Caide. He was a cripple, and well aware of the fact. 
 
   
 
-Caide’s job as a guard required him to do nothing, since Dan was a man that had no quarrel with anyone, and made no enemies for himself. Dan was skilled in business, and a shrewd negotiator. He has a sense for the desires of whomever he meets, and so uses it to get what he wants. Early on, he had taken the notice of the Cardinal, the local crime lord, and had taken him under his wing. Years passed, and Dan had made a name for himself. The Collector, they called him. One of the Cardinal's lieutenants, tasked with managing their organization's legitimate businesses and finances.
+Caide’s job as a guard required him to do nothing, since Dan was a man that had no quarrel with anyone, and made no enemies for himself. Dan was skilled in business, and a shrewd negotiator. He has a sense for the desires of whomever he meets, and so uses it to get what he wants. Early on, he had taken the notice of Vidal Asora, the local crime lord, and had taken him under his wing. Years passed, and Dan had made a name for himself. The Collector, they called him. One of Vidal Asora's lieutenants, tasked with managing their organization's legitimate businesses and finances.
 
   
 
@@ -16,11 +16,11 @@ At one point, Caide finds out about the existence of an Artifactian, a Sage that
 
   
 
-The previously aloof and unmotivated Caide has now found a purpose. He put all his effort into getting the money for the procedure. He got into a deal with someone from the King’s secret service, asking him to spy on the Cardinal. 
+The previously aloof and unmotivated Caide has now found a purpose. He put all his effort into getting the money for the procedure. He got into a deal with someone from the King’s secret service, asking him to spy on Vidal Asora. 
 
   
 
-At that point in time, multiple fires had been devastating the city. More than the usual summer fires. The Cardinal, in a response to Dan’s recent success, has given him a seemingly impossible task: to put a stop to the worsening summer fires. “It appears you’re proficient with the impossible… I must rely on you once again.”
+At that point in time, multiple fires had been devastating the city. More than the usual summer fires. Vidal Asora, in a response to Dan’s recent success, has given him a seemingly impossible task: to put a stop to the worsening summer fires. “It appears you’re proficient with the impossible… I must rely on you once again.”
 
   
 
@@ -32,7 +32,7 @@ As Dan was mulling over what to do next, he realizes that his worries might have
 
   
 
-Caide comes out with the fact that he has been leaking information about the Cardinal. He tells him of his spywork for the King’s secret service. Dan was pretty chill about it, and asked Caide to set up a meeting with this spymaster. 
+Caide comes out with the fact that he has been leaking information about Vidal Asora. He tells him of his spywork for the King’s secret service. Dan was pretty chill about it, and asked Caide to set up a meeting with this spymaster. 
 
   
   

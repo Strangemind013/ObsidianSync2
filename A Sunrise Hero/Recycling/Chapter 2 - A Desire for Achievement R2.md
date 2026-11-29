@@ -1,13 +1,13 @@
 Chapter Goals:
 - Introduce Dan (focus on characterization, hint at his Machiavellian tendencies)
-- Set up the world he’s living in (Redhallow and the Cardinal, etc.)
+- Set up the world he’s living in (Redhallow and Vidal Asora, etc.)
 
 
 
 
 [Dan is on the way to Canopy Hill. The axle of his cart broke, so he and Caide are walking the mountain path.]
 
-[Dan arrives, and the celebration is underway. Describe the grandeur of the Cardinal’s new villa, maybe lightly introduce the characters from Redhallow and that whole society they navigate.]
+[Dan arrives, and the celebration is underway. Describe the grandeur of Vidal Asora’s new villa, maybe lightly introduce the characters from Redhallow and that whole society they navigate.]
 
 [By the stables, Dan asks Caide what he thinks of a prominent noble’s security. Caide admits that he thinks it’s a bit excessive. A full compliment of guards just for a night out. Dan remarks to himself that it reveals how these nobles view them. They’ll take their money and attend their parties, but they’re still criminals in their eyes. He then asks Caide what’s the worst that could happen to them on the road back, and Caide explains in detail.]
 
@@ -43,7 +43,7 @@ Caide shrugged. “Anything can happen in a fight. More so a fight in the dark.�
 
 Caide scoffed. “Is that right? Then what purpose could you possibly have for wanting to know? *How would you fix this injustice in the world?* Spare me the riddles, Dan. If you want something, just ask.”
 
-“It’s purely hypothetical, if you must know. See, there’s something I need to discuss with our most honored guest. But here’s the problem–he doesn’t know me, does he? As far as he’s concerned, I’m just the Cardinal’s steward, maybe his head clerk. I know these nobles. He’s not likely to listen to me, let alone take me seriously.”
+“It’s purely hypothetical, if you must know. See, there’s something I need to discuss with our most honored guest. But here’s the problem–he doesn’t know me, does he? As far as he’s concerned, I’m just Vidal Asora’s steward, maybe his head clerk. I know these nobles. He’s not likely to listen to me, let alone take me seriously.”
 
 “And he’d take you seriously when you ambush him in the middle of the road? Quite the strategy you have there.”
 

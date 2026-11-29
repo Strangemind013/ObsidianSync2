@@ -11,9 +11,9 @@ What *Couldn't* Happen:
 -  Miero dies (not yet)
 
 What Could Happen:
-- Something related to the Cardinal
+- Something related to Vidal Asora
 - Aftermath of the dock riot
-- The Cardinal's men still looking to Dan for advice
+- Vidal Asora's men still looking to Dan for advice
 
 Plot:
 
@@ -61,7 +61,7 @@ Dan raised his eyebrows. "Mutiny? Why, I didn't think you had it in you, Kebre."
 
 "Wouldn't he?"
 
-"Not a chance. I don't know what kind of understanding, or deal, or gods-damned *blood pact* they might've had, but he's the Cardinal's man to the end. I think we both know how unwise it is to make an enemy of him."
+"Not a chance. I don't know what kind of understanding, or deal, or gods-damned *blood pact* they might've had, but he's Vidal Asora's man to the end. I think we both know how unwise it is to make an enemy of him."
 
 "He's just one man."
 
@@ -95,7 +95,7 @@ Kebre narrowed his eyes at him. "So? You think Hidar paid them a visit? Even so,
 
 "I would've known. I... I had someone keeping an eye on them. A spy, of sorts. Haven't heard from him in months--it's like he just disappeared. That's what bothered me in the first place. "
 
-"Maybe he-- Agh, fuck it. I don't believe you just yet, but let's say you're right. That seems like an overreaction on the Cardinal's part, don't you think? I've known him to be ruthless, but this..."
+"Maybe he-- Agh, fuck it. I don't believe you just yet, but let's say you're right. That seems like an overreaction on Vidal Asora's part, don't you think? I've known him to be ruthless, but this..."
 
 "I know... I didn't want to believe it either. You're the first to hear of this, and I don't plan on telling anyone else. You'd be wise to do the same."
 

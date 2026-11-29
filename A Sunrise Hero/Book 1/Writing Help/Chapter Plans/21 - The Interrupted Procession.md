@@ -5,7 +5,7 @@
 **Chapter number and working title:** Chapter 21 — The Interrupted Procession  
 **POV:** The princess; her personal name remains open.  
 **Time and location:** Meroun's wedding procession, a secluded refuge, and the royal return.  
-**Essential characters:** Princess, Caide, Cardinale, the king, rioters and attendants; Dan through his hidden arrangement.  
+**Essential characters:** Princess, Caide, Vidal Asora, the king, rioters and attendants; Dan through his hidden arrangement.  
 **Approximate word budget:** 3,300 words, provisional; the whole-book allocation is not fixed.
 
 #### Purpose
@@ -18,12 +18,12 @@
 **Stakes:** Her safety, bodily autonomy, and marriage.
 
 #### Dramatic question
-**Question driving the chapter:** Will the procession deliver her to Cardinale, or can she escape the marriage?  
+**Question driving the chapter:** Will the procession deliver her to Vidal Asora, or can she escape the marriage?  
 **Answer or meaningful progress provided:** The wedding is delayed, but the apparent rescue contains violence she does not understand.
 
 #### Opposition and tension
 **External resistance:** An arranged public marriage and a riot interrupt her movement.  
-**What the opposing character wants:** Cardinale wants the marriage completed; Caide wants the staged rescue to work and a reward for the crew.  
+**What the opposing character wants:** Vidal Asora wants the marriage completed; Caide wants the staged rescue to work and a reward for the crew.  
 **Internal pressure or competing desire:** She trusts Dan to prevent the marriage but lacks knowledge of his means.
 
 #### Causal sequence
@@ -46,7 +46,7 @@
 **Before to after:** Bride being delivered → injured royal returned under protection.  
 **Character interpretation:** She may feel relief, fear, and betrayal together; no prescribed forgiveness.  
 **Relationship effect:** Dan's love now has methods that can damage her trust; Caide fulfills the crew's practical hope.  
-**Next consequence:** Grin has the following week to kill Cardinale.
+**Next consequence:** Grin has the following week to kill Vidal Asora.
 
 #### Reader knowledge and continuity
 **What the reader must understand:** Latest baseline: she is not in on the riot or staged rescue. This supersedes the earlier broader suggestion of agreement.  

@@ -5,7 +5,7 @@
 **Chapter number and working title:** Chapter 20 — The Reward and the Bargain  
 **POV:** Dan.  
 **Time and location:** Royal reward audience, then the prison; before the wedding and following-week execution.  
-**Essential characters:** Dan, Caide, Cardinale, the king, the princess, Grin; relevant custodians.  
+**Essential characters:** Dan, Caide, Vidal Asora, the king, the princess, Grin; relevant custodians.  
 **Approximate word budget:** 4,000 words, provisional; the whole-book allocation is not fixed.
 
 #### Purpose
@@ -13,7 +13,7 @@
 **What would be lost if this chapter were removed:** The later riots, assassination, and forged succession would lack a clear personal decision.
 
 #### Character motivation
-**Immediate goal:** Initially secure recognition and the crew's release; later prevent the marriage and remove Cardinale.  
+**Immediate goal:** Initially secure recognition and the crew's release; later prevent the marriage and remove Vidal Asora.  
 **Underlying motive:** Stop living on terms that can never make him a son.  
 **Stakes:** The princess, the prisoners, the city, and Dan's moral responsibility.
 
@@ -22,17 +22,17 @@
 **Answer or meaningful progress provided:** He chooses power and revenge through a bargain that endangers the city.
 
 #### Opposition and tension
-**External resistance:** Caide selects jade instead of immediate pardons; the king rewards Cardinale with the princess; Grin demands valuable information.  
-**What the opposing character wants:** Cardinale wants the marriage and control; Caide wants restoration; Grin wants maximum despair.  
+**External resistance:** Caide selects jade instead of immediate pardons; the king rewards Vidal Asora with the princess; Grin demands valuable information.  
+**What the opposing character wants:** Vidal Asora wants the marriage and control; Caide wants restoration; Grin wants maximum despair.  
 **Internal pressure or competing desire:** Dan can accurately identify abuse while using that truth to excuse wider harm.
 
 #### Causal sequence
 **Starting situation:** The victory produces a reward choice.  
 **Trigger:** Caide takes the jade, still intending to find pardons later.  
 **First approach:** Dan attempts to preserve the remaining benefits of success.  
-**Complication:** The marriage is announced only after Caide's choice, and Cardinale's belief about noble birth destroys Dan's remaining hope.  
+**Complication:** The marriage is announced only after Caide's choice, and Vidal Asora's belief about noble birth destroys Dan's remaining hope.  
 **Response:** Dan learns the tortured Grin is already beyond their capacity to contain and seeks an audience.  
-**Turning point:** He trades the information that Tahan's death would devastate Meroun for Grin killing both Tahan and Cardinale.
+**Turning point:** He trades the information that Tahan's death would devastate Meroun for Grin killing both Tahan and Vidal Asora.
 
 #### Decision and action
 **Options the character perceives:** Accept the marriage, resist without Grin, or exploit an escape he cannot prevent.  
@@ -46,7 +46,7 @@
 **Before to after:** Son seeking approval → claimant choosing his own power through lethal means.  
 **Character interpretation:** He tells himself removing abusers will let him do better; the Tahan bargain tests that justification.  
 **Relationship effect:** Trust with his father ends; Caide's priorities also wound him.  
-**Next consequence:** The wedding must be delayed until Grin can kill Cardinale.
+**Next consequence:** The wedding must be delayed until Grin can kill Vidal Asora.
 
 #### Reader knowledge and continuity
 **What the reader must understand:** Caide has no pardon solution when he chooses jade; the engagement is announced afterward. Dan and Caide know escape is inevitable, but Caide need not know the assassination bargain.  
@@ -58,14 +58,14 @@
 
 #### Scene list
 1. **Location:** Royal audience | **Objective:** Secure rewards and recognition | **Resistance:** Jade choice and marriage announcement | **Outcome:** Dan sees the pattern as permanent.
-2. **Location:** Private confrontation | **Objective:** Seek a final answer from Cardinale | **Resistance:** Divine-right exclusion | **Outcome:** Dan accepts that he was a tool.
-3. **Location:** Prison audience | **Objective:** Turn inevitable escape to his advantage | **Resistance:** Grin requires information | **Outcome:** A bargain names Cardinale and Tahan.
+2. **Location:** Private confrontation | **Objective:** Seek a final answer from Vidal Asora | **Resistance:** Divine-right exclusion | **Outcome:** Dan accepts that he was a tool.
+3. **Location:** Prison audience | **Objective:** Turn inevitable escape to his advantage | **Resistance:** Grin requires information | **Outcome:** A bargain names Vidal Asora and Tahan.
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:** Dan supplies the name of the person whose death will hurt Meroun most.
 
 #### One sentence summary
-Because Cardinale's marriage reward proves Dan can never earn sonship, Dan exploits Grin's inevitable escape by trading the city's greatest hope for the deaths that will open his own path to power.
+Because Vidal Asora's marriage reward proves Dan can never earn sonship, Dan exploits Grin's inevitable escape by trading the city's greatest hope for the deaths that will open his own path to power.
 
 #### Drafting readiness
 - [x] I know why this chapter belongs here.

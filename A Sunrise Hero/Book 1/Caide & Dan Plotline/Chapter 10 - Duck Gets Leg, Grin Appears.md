@@ -2,6 +2,6 @@ Goals:
 
 - Duck gets a peg leg
 - Show Dan shrewdly piecing together that Caide is a Sage. 
-- Threat of The Cardinal looms
+- Threat of Vidal Asora looms
 - Smokesons are getting along great, Duck reveals his true name. “That’s nice, but we’re still calling you Duck.”
 - Grin appears, end with cliffhanger

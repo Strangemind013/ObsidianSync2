@@ -1,8 +1,8 @@
-Dan might’ve rubbed his temple down to the bone from all the shit he had to deal with today. One after the other, issues and disputes appeared before him, expecting him to provide a solution. A never-ending series of headaches. Some minister’s son hadn’t come home for a month, sisters quarreling over inheritance, and a desperate man seeking to prove his wife’s adultery. All favors asked of the Cardinal–supposed champion of the poor and helper of the needy. A friend to all.
+Dan might’ve rubbed his temple down to the bone from all the shit he had to deal with today. One after the other, issues and disputes appeared before him, expecting him to provide a solution. A never-ending series of headaches. Some minister’s son hadn’t come home for a month, sisters quarreling over inheritance, and a desperate man seeking to prove his wife’s adultery. All favors asked of Vidal Asora–supposed champion of the poor and helper of the needy. A friend to all.
 
 If only they knew.
 
-A scattering of papers, scrolls, and open ledgers rustled in the breeze around his low writing desk–heralds of dire tidings brought on by getting kicked out of Redhallow. A quick look at his finances showed a wince-inducing lack of personal wealth. As it turned out, he never really owned anything. He’d simply been managing and growing the Cardinal’s wealth all these years. And look where it got him.
+A scattering of papers, scrolls, and open ledgers rustled in the breeze around his low writing desk–heralds of dire tidings brought on by getting kicked out of Redhallow. A quick look at his finances showed a wince-inducing lack of personal wealth. As it turned out, he never really owned anything. He’d simply been managing and growing Vidal Asora’s wealth all these years. And look where it got him.
 
 A knock on the door from Daril cut his musings short. Another one? The sunlight filtering in from the window had been turning to that almost-dinner shade of orange. This better be quick. He’d been here all day, and his stomach was complaining. “Come in,” Dan said with a sigh. The one at the door, however, proved to be a pleasant surprise.
 
@@ -20,11 +20,11 @@ He gathered sheaves of paper into a neat stack on his desk in a futile effort at
 
 Meita cleared her throat and nodded. “I understand.” She reached forward and gently took Dan’s hand in her own, pressing his knuckles to her forehead. “Thank you for your help last night, young master. I–”
 
-Dan’s eyebrows shot up in surprise. “Ah,” he stammered, gingerly pulling his hand back as heat rushed through his cheeks. Meita’s hands were absurdly soft and pleasantly warm, like smoke made flesh. “Truth be told,” Dan said, “I barely did anything. Just gave some orders. More importantly, it’s the Cardinal’s influence and means that made it possible.”
+Dan’s eyebrows shot up in surprise. “Ah,” he stammered, gingerly pulling his hand back as heat rushed through his cheeks. Meita’s hands were absurdly soft and pleasantly warm, like smoke made flesh. “Truth be told,” Dan said, “I barely did anything. Just gave some orders. More importantly, it’s Vidal Asora’s influence and means that made it possible.”
 
-I do all the work, and the Cardinal gets all the flowers.
+I do all the work, and Vidal Asora gets all the flowers.
 
-Wouldn’t be the worst idea to stop acting in the old man’s best interest, but what else could he do? He had to redeem himself, no matter what it required. Surely the Cardinal would realize how indispensable he was. Maybe he already did, and was merely too stubborn to admit it. It would then be up to Dan to give him an excuse. An undeniable reason to take him back.
+Wouldn’t be the worst idea to stop acting in the old man’s best interest, but what else could he do? He had to redeem himself, no matter what it required. Surely Vidal Asora would realize how indispensable he was. Maybe he already did, and was merely too stubborn to admit it. It would then be up to Dan to give him an excuse. An undeniable reason to take him back.
 
 Meita’s mouth twisted in a pained smile–one that could get a moneylender to consider philanthropy. She took a deep, shuddering breath, eyes brimming with tears. “I swear I don’t know what happened. I woke up and he’s–” She bit on her lip and choked down a sob.
 
@@ -160,7 +160,7 @@ Aunt Tahede pursed her lips in thought, likely trying to poke holes in his ruse.
 
 “Ordinarily,” Dan said, “the honor of being at your service would’ve been enough, but the times haven’t been kind, as you can see…”
 
-Ordinarily, Dan would’ve told the truth. The Lin-lang owed the Cardinal a favor, and refused any sort of payment. But he needed the money, now more than ever.
+Ordinarily, Dan would’ve told the truth. The Lin-lang owed Vidal Asora a favor, and refused any sort of payment. But he needed the money, now more than ever.
 
 Aunt Tahede bowed low, her forehead touching the floor. “Please accept my apologies, young master–for my unwarranted hostility. You were right. It was simply a misunderstanding. Thank you for your invaluable assistance,” She gave a well-practiced smile, something meant to emulate warmth and motherly affection, by the looks of it. “I am fortunate to be your friend.”
 

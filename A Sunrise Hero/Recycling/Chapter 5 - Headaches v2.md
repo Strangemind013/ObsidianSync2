@@ -10,7 +10,7 @@ Goals:
 - Crisis: Will he be able to wake Caide from his funk?
 - Resolution: Caide shows signs of life
 
-Dan might’ve rubbed his temple down to the bone from all he had to deal with today. One after the other, issues and disputes appeared before him, expecting him to provide a solution. A never-ending series of headaches. Some minister’s son hadn’t come home for a month, sisters quarreling over inheritance, and a desperate man seeking to prove his wife’s adultery. All favors asked of the Cardinal–supposed champion of the poor and helper of the needy. A friend to all.
+Dan might’ve rubbed his temple down to the bone from all he had to deal with today. One after the other, issues and disputes appeared before him, expecting him to provide a solution. A never-ending series of headaches. Some minister’s son hadn’t come home for a month, sisters quarreling over inheritance, and a desperate man seeking to prove his wife’s adultery. All favors asked of Vidal Asora–supposed champion of the poor and helper of the needy. A friend to all.
 
 If only they knew.
 
@@ -32,9 +32,9 @@ Daril gave a small bow, backed away, and closed the door softly behind him.
 
 “My dear lady,” Dan said, hand on his chest in a small bow, “to what do I owe this honor?”
 
-[Dan shows insecurity with the state of his study,  and assures the lady that this is all temporary.  He firmly believes that once he clears his name, and does what the cardinal wants, he’ll be welcomed back to Redhallow]
+[Dan shows insecurity with the state of his study,  and assures the lady that this is all temporary.  He firmly believes that once he clears his name, and does what Vidal Asora wants, he’ll be welcomed back to Redhallow]
 
-[Lady Tahede butters Dan up, showering him with praise and saying that Redhallow would fall apart without him, if it hasn’t already. Dan admits to himself that its true, but tells himself that it was a mutual thing–that he’d be nothing if not for the Cardinal. ]
+[Lady Tahede butters Dan up, showering him with praise and saying that Redhallow would fall apart without him, if it hasn’t already. Dan admits to himself that its true, but tells himself that it was a mutual thing–that he’d be nothing if not for Vidal Asora. ]
 
 “Well,” Dan said, “I must say that I am sufficiently flattered, my lady. Well enough that we can carry on and proceed with your true purpose. So I ask again–to what do I owe this honor?”
 

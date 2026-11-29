@@ -27,7 +27,7 @@
 **Internal pressure or competing desire:** Dan wants to believe governing well can justify how he got here.
 
 #### Causal sequence
-**Starting situation:** Cardinale's death leaves both a household succession and a government vacancy.  
+**Starting situation:** Vidal Asora's death leaves both a household succession and a government vacancy.  
 **Trigger:** Dan presents the pre-existing forged heir declaration.  
 **First approach:** He argues continuity through competence and recognition.  
 **Complication:** The document is vulnerable, but deeper inquiry would disrupt the nobles' preferred settlement.  
@@ -65,7 +65,7 @@
 **Final action, exchange, image, discovery, or unresolved development:** Proposed: Dan signs the compensation order with his own authority rather than his father's.
 
 #### One sentence summary
-Because Cardinale's death leaves a crisis vacancy, Dan uses his forged heir declaration to secure recognition and appointment, then makes a first governing choice that cannot erase the bargain behind his rise.
+Because Vidal Asora's death leaves a crisis vacancy, Dan uses his forged heir declaration to secure recognition and appointment, then makes a first governing choice that cannot erase the bargain behind his rise.
 
 #### Drafting readiness
 - [x] I know why this chapter belongs here.

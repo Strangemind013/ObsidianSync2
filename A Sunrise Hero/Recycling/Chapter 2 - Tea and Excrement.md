@@ -90,7 +90,7 @@ Dan snorted. “I did the numbers. Three thousand gold marks? That’s eighteen 
 
 Eighteen years. Fuck that. Caide couldn’t even wait another day. For too long he’d been up all night with an unbearable itch in his left palm. Why would a missing limb itch? He would’ve understood if it was on his stump of a shoulder. That he could scratch. But his palm?
 
-Caide flashed him a sour smile. “I don’t suppose I could get an advance? Surely the Cardinal’s genius bookkeeper could pull something out of his perfumed bottom?”
+Caide flashed him a sour smile. “I don’t suppose I could get an advance? Surely Vidal Asora’s genius bookkeeper could pull something out of his perfumed bottom?”
 
 Dan frowned. “Don’t you think I haven’t thought about it? You know I’m on your side, Caide. Always. But this…” He huffed, wiping his brow with his silk scarf. “I just count the coins, alright? As much as I’d want to–the old man would kill me. I’m sorry. I got nothing.”
 

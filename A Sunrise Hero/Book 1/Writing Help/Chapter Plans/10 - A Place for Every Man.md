@@ -30,7 +30,7 @@
 **Starting situation:** The crew has begun receiving praise and using its new support.  
 **Trigger:** Duck returns with a peg leg and a changed range of tasks.  
 **First approach:** Lon helps adapt a cart, tool, or work routine.  
-**Complication:** A practical limitation defeats the first attempt; authority from Cardinale's circle is still threatening.  
+**Complication:** A practical limitation defeats the first attempt; authority from Vidal Asora's circle is still threatening.  
 **Response:** They find a role that Duck can actually perform and complete another useful response.  
 **Turning point:** Grin appears and orders them to stop.
 
@@ -81,6 +81,6 @@ Unchecked boxes identify real remaining decisions, not a judgment that every oth
 #### Open decisions
 - Confirm Lon as the ballista builder or give this proposed role and POV to another non-Sage prisoner.
 - Choose one concrete adaptation; avoid turning the chapter into an equipment catalogue.
-- Decide what form Cardinale's continuing pressure takes without adding another antagonist subplot.
+- Decide what form Vidal Asora's continuing pressure takes without adding another antagonist subplot.
 
 Companion reference: [[Chapter Planning Guide]] · [[Chapter Plan Index]]

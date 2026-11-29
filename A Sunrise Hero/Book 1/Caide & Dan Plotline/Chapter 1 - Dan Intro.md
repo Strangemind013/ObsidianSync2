@@ -14,7 +14,7 @@ The minister spoke inane pleasantries, but Dan just heard *move it along, fat bo
 
 "You haven't even asked who I am."
 
-"No need, you're Minister Cardinale's steward, are you not?"
+"No need, you're Minister Vidal Asora's steward, are you not?"
 
 "With all due respect, Minister. I am his adopted son." All but in paper.
 
@@ -30,7 +30,7 @@ Dan thinks about what these underhanded insults truly meant. He's not insulted.
 
 "And which subject would that be?"
 
-"Minister Cardinale is requesting the exclusive use, for a period of six to seven moons, of a number of your warehouses."
+"Minister Vidal Asora is requesting the exclusive use, for a period of six to seven moons, of a number of your warehouses."
 
 "Which ones?"
 
@@ -66,7 +66,7 @@ The Minister reacts strongly for a moment, though he reined himself in pretty we
 
 Dan clarifies that he’s not threatening him, merely presenting options. He wants to be his friend. He explains that he urgently needs the warehouses, for something that benefits everyone. He promises discretion with this whole matter.
 
-“It was a mystery among us, how Minister Cardinale had the wits to further himself so suddenly. Now I know.”
+“It was a mystery among us, how Minister Vidal Asora had the wits to further himself so suddenly. Now I know.”
 
 He agrees to Dan’s proposal.
 

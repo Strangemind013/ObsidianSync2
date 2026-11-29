@@ -196,7 +196,7 @@ Dan nodded and motioned for him to continue.
 
 “He just made copies,” Caide said, shrugging. “Had some scribes with him. Before the sun was up, I’ve put it back where I found it. Quick, clean, and without incident.”
 
-“Until the Cardinal found out, that is,” Dan said. He had a thoughtful look on him, the kind he had when he was planning something. “But you told me the how of it. I’m asking you why.”
+“Until Vidal Asora found out, that is,” Dan said. He had a thoughtful look on him, the kind he had when he was planning something. “But you told me the how of it. I’m asking you why.”
 
 “I didn’t see any other way,” Caide said quietly.
 
