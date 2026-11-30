@@ -32,9 +32,9 @@
 
 #### Decision and action
 **Options the character perceives:**  Either convince Dan verbally, or force his hand with the arranged assailants (an audition)
-**Cost or risk of each option:**  Caide is ashamed of begging. It
-**Decision:**  
-**Action taken:**  
+**Cost or risk of each option:**  Caide is ashamed of asking for help. He thinks it’s begging and hurts his pride. He risks his friendship with Dan, reveals his long-held secret, and puts himself in danger to force Dan’s hand.
+**Decision:**  He was left with no choice but to force Dan’s hand and fight the assailants.
+**Action taken:**  Uses sagecraft to win
 **If the chapter breaks before this is completed, where it continues:**
 
 #### Outcome and change

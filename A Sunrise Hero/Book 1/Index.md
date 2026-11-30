@@ -4,10 +4,8 @@ longform:
   title: Book 1
   workflow: Default Workflow
   sceneFolder: /
-  scenes:
-    - World Building
-    - Chapter 1
+  scenes: []
   ignoredFiles:
     - Scribbles
-    - null
+    - 
 ---
