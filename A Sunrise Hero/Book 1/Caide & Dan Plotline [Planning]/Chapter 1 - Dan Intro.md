@@ -48,17 +48,17 @@
 **What the reader must understand:**  Dan’s character, the dynamic between him and his father, and his common-born status. We hint here that the nobility immensely value noble birth.
 **What the POV character knows or misunderstands:**  Meroun is at risk of starvation, and he thinks only he recognizes this. 
 **What remains concealed and why the concealment is fair:**  How Dan intends to hold up his end of the bargain.
-**Earlier setup paid off:**  Sets up a few things: Deal with Shim (Granary permits, and getting someone out of prison), Dan & Ruha, Dan & Vidal, Dan’s commonborn and adoption, Dan’s character
-**Later event prepared:**  
-**Relevant worldbuilding or magic rules:**
+**Earlier setup paid off:**  None, first chapter
+**Later event prepared:**  Sets up a few things: Deal with Shim (Granary permits, and getting someone out of prison), Dan & Ruha, Dan & Vidal, Dan’s commonborn and adoption, Dan’s character
+**Relevant worldbuilding or magic rules:** House of Growth (headed by Minister Shim) is in charge of granary permits, Minister Ahora (Dan’s adaptive father) is head of the House of Works, which are in charge of roads and construction. Establishes nobility and common born dynamics
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
 2. Shim Estate | Granary Permits | Dan is common born | Agree to dispose of Shim heir
-3. Snowdrop Garden | 
+3. Snowdrop Garden | Impress Ruha and report on progress | Ruha wants quality time instead | Dan still focuses on being “worthy”
 
 #### Closing beat
-**Final action, exchange, image, discovery, or unresolved development:**
+**Final action, exchange, image, discovery, or unresolved development:** 
 
 #### One sentence summary
 Because [situation], [character] tries to [goal], but [opposition] forces them to [response], resulting in [change or consequence].
