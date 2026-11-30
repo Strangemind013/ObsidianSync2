@@ -11,27 +11,27 @@
 #### Character motivation
 **Immediate goal:**  Get Dan to sponsor his prosthesis
 **Underlying motive:**  Wants to be whole again
-**Stakes:**  Caide’s way of life, self-esteem, combat abilities, will to live
+**Stakes:**  Friendship with Dan, Caide’s way of life, self-esteem, combat abilities, will to live, secret that he’s a sage
 
 #### Dramatic question
 **Question driving the chapter:**  Will Caide convince Dan to pay for his prosthesis?
-**Answer or meaningful progress provided:** Yes, Dan is forced into it.
+**Answer or meaningful progress provided:** Yes, Dan is forced into it after Caide revealed he’s a sage.
 
 #### Opposition and tension
 **External resistance:**  Dan initially refuses with good reason.
 **What the opposing character wants:**  To not go broke.
-**Internal pressure or competing desire:** Caide cannot stomach asking for help. Instead he offers a service unique to him.
+**Internal pressure or competing desire:** Caide cannot stomach asking for help. Instead he offers a service unique to him but reveals a secret.
 
 #### Causal sequence
 **Starting situation:**  Difficulty getting dressed to show his frustration with being a cripple
 **Trigger:**  Dan declines his request for money
 **First approach:**  Caide tries to reason with him and rationalize the need for the prosthesis.
-**Complication:**  Caide as arranged an ambush, forces Dan’s hand.
+**Complication:**  Caide as arranged an ambush, reveals he’s a sage, forces Dan’s hand.
 **Response:**  Caide demonstrates competence, defeats the assailants.
 **Turning point:** Dan agrees to pay for his arm.
 
 #### Decision and action
-**Options the character perceives:**  
+**Options the character perceives:**  Either convince Dan verbally, or force his hand with the arranged assailants (an audition)
 **Cost or risk of each option:**  
 **Decision:**  
 **Action taken:**  
