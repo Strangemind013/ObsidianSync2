@@ -38,11 +38,11 @@
 **If the chapter breaks before this is completed, where it continues:**
 
 #### Outcome and change
-**Practical result:**  
-**Before to after:**  
-**Character interpretation:**  
-**Relationship effect:**  
-**Next consequence:**
+**Practical result:**  Caide secures funding, Dan goes broke
+**Before to after:** Crippled beggar  > employed sage
+**Character interpretation:**  He will properly earn the money, like a down payment for his service as a sage
+**Relationship effect:**  Dan gains a powerful ally, but there is a small crack in their relationship
+**Next consequence:** Dan is financially vulnerable
 
 #### Reader knowledge and continuity
 **What the reader must understand:**  
