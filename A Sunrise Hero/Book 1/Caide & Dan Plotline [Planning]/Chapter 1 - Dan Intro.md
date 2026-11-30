@@ -48,7 +48,7 @@
 **What the reader must understand:**  Dan’s character, the dynamic between him and his father, and his common-born status. We hint here that the nobility immensely value noble birth.
 **What the POV character knows or misunderstands:**  Meroun is at risk of starvation, and he thinks only he recognizes this. 
 **What remains concealed and why the concealment is fair:**  How Dan intends to hold up his end of the bargain.
-**Earlier setup paid off:**  
+**Earlier setup paid off:**  Sets up a few things: Deal with Shim (Granary permits, and getting someone out of prison), Dan & Ruha, Dan & Vidal, Dan’s commonborn and adoption, Dan’s character
 **Later event prepared:**  
 **Relevant worldbuilding or magic rules:**
 
