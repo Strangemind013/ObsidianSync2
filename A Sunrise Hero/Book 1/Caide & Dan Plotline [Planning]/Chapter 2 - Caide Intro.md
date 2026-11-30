@@ -1,31 +1,31 @@
 **Chapter number and working title:** Chapter 2 - Caide Intro  
-**POV:**  
-**Time and location:**  
-**Essential characters:**  
-**Approximate word budget:**
+**POV:**  Caide
+**Time and location:**  Caide’s room, Teahouse, Sketchy alley in Meroun
+**Essential characters:**  Caide, Dan, goons, NPCs
+**Approximate word budget:** 3000
 
 #### Purpose
-**Main contribution to the book:**  
-**What would be lost if this chapter were removed:**
+**Main contribution to the book:**  Introduce Caide
+**What would be lost if this chapter were removed:** Knowledge of Caide’s objectives, reader symapthy, important setup
 
 #### Character motivation
-**Immediate goal:**  
-**Underlying motive:**  
-**Stakes:**
+**Immediate goal:**  Get Dan to sponsor his prosthesis
+**Underlying motive:**  Wants to be whole again
+**Stakes:**  Caide’s way of life, self-esteem, combat abilities, will to live
 
 #### Dramatic question
-**Question driving the chapter:**  
-**Answer or meaningful progress provided:**
+**Question driving the chapter:**  Will Caide convince Dan to pay for his prosthesis?
+**Answer or meaningful progress provided:** Yes, Dan is forced into it.
 
 #### Opposition and tension
-**External resistance:**  
-**What the opposing character wants:**  
-**Internal pressure or competing desire:**
+**External resistance:**  Dan initially refuses with good reason.
+**What the opposing character wants:**  To not go broke.
+**Internal pressure or competing desire:** Caide cannot stomach asking for help. Instead he offers a service unique to him.
 
 #### Causal sequence
-**Starting situation:**  
-**Trigger:**  
-**First approach:**  
+**Starting situation:**  Difficulty getting dressed to show his frustration with being a cripple
+**Trigger:**  Dan declines his request for money
+**First approach:**  Caide tries to reason with him and r
 **Complication:**  
 **Response:**  
 **Turning point:**
