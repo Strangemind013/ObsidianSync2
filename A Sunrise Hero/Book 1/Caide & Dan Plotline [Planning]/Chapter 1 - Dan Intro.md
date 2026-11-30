@@ -58,19 +58,19 @@
 3. Snowdrop Garden | Impress Ruha and report on progress | Ruha wants quality time instead | Dan still focuses on being “worthy”
 
 #### Closing beat
-**Final action, exchange, image, discovery, or unresolved development:** 
+**Final action, exchange, image, discovery, or unresolved development:** Dan asks her to wait until he becomes worthy of her hand, and she tells him he already is.
 
 #### One sentence summary
-Because [situation], [character] tries to [goal], but [opposition] forces them to [response], resulting in [change or consequence].
+Because Dan needs granary permits, he proposes a deal with Minister Shim, but he forces Dan to get rid of his imprisoned son instead, resulting in a moral quandary for him.
 
 #### Drafting readiness
-- [ ] I know why this chapter belongs here.
-- [ ] The immediate goal and personal motivation are clear.
-- [ ] The resistance specifically interferes with that goal.
-- [ ] Attempts and responses form a causal sequence.
-- [ ] The principal turning point and intended outcome are clear.
-- [ ] Something meaningful changes or advances.
-- [ ] Essential viewpoint knowledge and continuity are resolved.
-- [ ] I can summarise what happens through concrete actions and consequences.
+- [x] I know why this chapter belongs here.
+- [x] The immediate goal and personal motivation are clear.
+- [x] The resistance specifically interferes with that goal.
+- [x] Attempts and responses form a causal sequence.
+- [x] The principal turning point and intended outcome are clear.
+- [x] Something meaningful changes or advances.
+- [x] Essential viewpoint knowledge and continuity are resolved.
+- [x] I can summarise what happens through concrete actions and consequences.
 
 Companion reference: [[Chapter Planning Guide]]
