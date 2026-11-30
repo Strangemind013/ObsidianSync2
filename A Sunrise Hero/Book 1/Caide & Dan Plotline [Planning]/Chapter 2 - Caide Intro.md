@@ -25,10 +25,10 @@
 #### Causal sequence
 **Starting situation:**  Difficulty getting dressed to show his frustration with being a cripple
 **Trigger:**  Dan declines his request for money
-**First approach:**  Caide tries to reason with him and r
-**Complication:**  
-**Response:**  
-**Turning point:**
+**First approach:**  Caide tries to reason with him and rationalize the need for the prosthesis.
+**Complication:**  Caide as arranged an ambush, forces Dan’s hand.
+**Response:**  Caide demonstrates competence, defeats the assailants.
+**Turning point:** Dan agrees to pay for his arm.
 
 #### Decision and action
 **Options the character perceives:**  
