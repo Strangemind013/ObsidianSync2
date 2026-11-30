@@ -32,7 +32,7 @@
 
 #### Decision and action
 **Options the character perceives:**  Either convince Dan verbally, or force his hand with the arranged assailants (an audition)
-**Cost or risk of each option:**  
+**Cost or risk of each option:**  Caide is ashamed of begging. It
 **Decision:**  
 **Action taken:**  
 **If the chapter breaks before this is completed, where it continues:**
