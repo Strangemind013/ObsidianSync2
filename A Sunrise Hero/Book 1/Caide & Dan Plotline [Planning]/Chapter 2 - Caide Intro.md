@@ -45,9 +45,9 @@
 **Next consequence:** Dan is financially vulnerable
 
 #### Reader knowledge and continuity
-**What the reader must understand:**  
-**What the POV character knows or misunderstands:**  
-**What remains concealed and why the concealment is fair:**  
+**What the reader must understand:**  Caide’s motivations, Dan’s sudden bankruptcy, a hint at the magic system
+**What the POV character knows or misunderstands:**  That getting his arm back will fix everything, 
+**What remains concealed and why the concealment is fair:**  What Dan thinks about all this, if their friendship still holds
 **Earlier setup paid off:**  
 **Later event prepared:**  
 **Relevant worldbuilding or magic rules:**
