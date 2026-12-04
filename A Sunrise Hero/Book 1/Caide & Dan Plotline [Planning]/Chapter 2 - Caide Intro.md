@@ -48,9 +48,9 @@
 **What the reader must understand:**  Caide’s motivations, Dan’s sudden bankruptcy, a hint at the magic system
 **What the POV character knows or misunderstands:**  That getting his arm back will fix everything, 
 **What remains concealed and why the concealment is fair:**  What Dan thinks about all this, if their friendship still holds
-**Earlier setup paid off:**  
-**Later event prepared:**  
-**Relevant worldbuilding or magic rules:**
+**Earlier setup paid off:**  Dressing scene sets up the next scene of Caide doing anything to get his arm back
+**Later event prepared:**  Dan’s bankruptcy, the jade for Caide’s arm sinking in the river
+**Relevant worldbuilding or magic rules:** Basics of sagecraft
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
