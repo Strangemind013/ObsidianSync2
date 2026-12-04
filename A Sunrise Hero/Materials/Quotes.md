@@ -65,4 +65,4 @@
 - “Treason?” Dan chuckled. “Honestly, there’s something to be said about how you always jump to the worst conclusions. You should look into that, you know? Reflect.”
 - “That’s the thing about nobility. You go your entire life being told that you’re special, chosen by heaven. That you’re better, more powerful. And in time you grow to believe it. I will relieve you of these delusions.”
 - [About money] Of course you don’t. You’ve been wealthy all your life. Haven’t had the pleasure myself. Easy to forget about air until someone gets their hands around your throat.
-  - “Look at him–he’s wearing *armor.* Mean’s he’s scared of getting stabbed, and well he should be.”
+  - “Look at him–he’s wearing *armor.* Means he’s scared of getting stabbed, and well he should be.”
