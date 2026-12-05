@@ -54,6 +54,8 @@
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
+2. Caide’s room | Get Dressed | One arm | Got dressed but sloppy, rock in his shoe
+3. 
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
