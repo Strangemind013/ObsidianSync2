@@ -59,19 +59,19 @@
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
-Fine, get the arm. If this is how you fight with one hand,
+“Fine,” Dan said. “Get the arm. If this is how you fight one-handed… With both your hands we will conquer this city.”
 
 #### One sentence summary
-Because [situation], [character] tries to [goal], but [opposition] forces them to [response], resulting in [change or consequence].
+Because Caide is missing an arm, he tries to convince Dan to fund his prosthesis, but Dan’s financial situation forces him to decline, leaving Caide no choice but to reveal that he’s a sage and offer his service, resulting in Dan agreeing, even if it will bankrupt him.
 
 #### Drafting readiness
-- [ ] I know why this chapter belongs here.
-- [ ] The immediate goal and personal motivation are clear.
-- [ ] The resistance specifically interferes with that goal.
-- [ ] Attempts and responses form a causal sequence.
-- [ ] The principal turning point and intended outcome are clear.
-- [ ] Something meaningful changes or advances.
-- [ ] Essential viewpoint knowledge and continuity are resolved.
-- [ ] I can summarise what happens through concrete actions and consequences.
+- [x] I know why this chapter belongs here.
+- [x] The immediate goal and personal motivation are clear.
+- [x] The resistance specifically interferes with that goal.
+- [x] Attempts and responses form a causal sequence.
+- [x] The principal turning point and intended outcome are clear.
+- [x] Something meaningful changes or advances.
+- [x] Essential viewpoint knowledge and continuity are resolved.
+- [x] I can summarise what happens through concrete actions and consequences.
 
 Companion reference: [[Chapter Planning Guide]]
