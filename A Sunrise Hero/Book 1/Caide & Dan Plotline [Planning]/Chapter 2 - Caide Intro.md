@@ -55,10 +55,11 @@
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
 2. Caide’s room | Get Dressed | One arm | Got dressed but sloppy, rock in his shoe
-3. 
+3. Teahouse (Indoor and outdoor) | Convince Dan to fund arm | Dan’s broke | Goons show up, Caide fights them, Dan agrees
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
+Fine, get the arm. If this is how you fight with one hand,
 
 #### One sentence summary
 Because [situation], [character] tries to [goal], but [opposition] forces them to [response], resulting in [change or consequence].
