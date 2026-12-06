@@ -20,7 +20,7 @@
 #### Opposition and tension
 **External resistance:**  Vidal Asora controls the meeting, the household, and Dan's delegated authority.  
 **What the opposing character wants:**  Put Dan in his place, punish his insubordination
-**Internal pressure or competing desire:**  Dan cannot easily condemn the man whose approval defines his worth.
+**Internal pressure or competing desire:**  Dan believes he is right, and couldn’t fathom that his actions could be interpreted otherwise.
 
 #### Causal sequence
 **Starting situation:**  
