@@ -2,25 +2,25 @@
 **POV:**  Dan
 **Time and location:**  Ahora Estate
 **Essential characters:**  Dan, Vidal, House of Works senior staff
-**Approximate word budget:**300
+**Approximate word budget:** 3000
 
 #### Purpose
-**Main contribution to the book:**  
-**What would be lost if this chapter were removed:**
+**Main contribution to the book:**  Dan’s inciting incident
+**What would be lost if this chapter were removed:** No kickoff to Dan’s plot
 
 #### Character motivation
-**Immediate goal:**  
-**Underlying motive:**  
-**Stakes:**
+**Immediate goal:**  Give report, Justify his actions
+**Underlying motive:**  Earn his father’s approval
+**Stakes:** Dan’s power and status, Vidal’s respect and approval
 
 #### Dramatic question
-**Question driving the chapter:**  
-**Answer or meaningful progress provided:**
+**Question driving the chapter:**  Can Dan justify his actions as initiative?
+**Answer or meaningful progress provided:** No, Vidal takes his initiative as insubordination
 
 #### Opposition and tension
-**External resistance:**  
-**What the opposing character wants:**  
-**Internal pressure or competing desire:**
+**External resistance:**  Vidal Asora controls the meeting, the household, and Dan's delegated authority.  
+**What the opposing character wants:**  Put Dan in his place, punish his insubordination
+**Internal pressure or competing desire:**  Dan cannot easily condemn the man whose approval defines his worth.
 
 #### Causal sequence
 **Starting situation:**  

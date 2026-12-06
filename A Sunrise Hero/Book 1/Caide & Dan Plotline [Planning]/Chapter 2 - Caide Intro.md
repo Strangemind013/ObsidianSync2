@@ -20,7 +20,7 @@
 #### Opposition and tension
 **External resistance:**  Dan initially refuses with good reason.
 **What the opposing character wants:**  To not go broke.
-**Internal pressure or competing desire:** Caide cannot stomach asking for help. Instead he offers a service unique to him but reveals a secret.
+**Internal pressure or competing desire:** Caide cannot stomach asking for help and feeling useless. Instead he offers a service unique to him but reveals a secret.
 
 #### Causal sequence
 **Starting situation:**  Difficulty getting dressed to show his frustration with being a cripple
