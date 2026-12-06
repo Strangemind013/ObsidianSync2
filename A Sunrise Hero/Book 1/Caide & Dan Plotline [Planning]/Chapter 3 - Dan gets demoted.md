@@ -1,8 +1,8 @@
 **Chapter number and working title:** Chapter 3 - Dan gets demoted  
-**POV:**  
-**Time and location:**  
-**Essential characters:**  
-**Approximate word budget:**
+**POV:**  Dan
+**Time and location:**  Ahora Estate
+**Essential characters:**  Dan, Vidal, House of Works senior staff
+**Approximate word budget:**300
 
 #### Purpose
 **Main contribution to the book:**  
