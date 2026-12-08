@@ -31,11 +31,11 @@
 **Turning point:** Dan agrees to pay for his arm.
 
 #### Decision and action
-**Options the character perceives:**  Either convince Dan verbally, or force his hand with the arranged assailants (an audition)
-**Cost or risk of each option:**  Caide is ashamed of asking for help. He thinks it’s begging and hurts his pride. He risks his friendship with Dan, reveals his long-held secret, and puts himself in danger to force Dan’s hand.
-**Decision:**  He was left with no choice but to force Dan’s hand and fight the assailants.
-**Action taken:**  Uses sagecraft to win
-**If the chapter breaks before this is completed, where it continues:**
+**Options the character perceives:**  Believes he can now become whole again and pay Dan back with service
+**Cost or risk of each option:**  Caide doesn’t want charity, he wants to earn the prosthetic. However he risks being found out as a sage
+**Decision:**  No decision to be made, he’s bound by his honor
+**Action taken:**  
+**If the chapter breaks before this is completed, where it continues:** The choice is taken away from him since the jade will sink in the bottom of the crescent
 
 #### Outcome and change
 **Practical result:**  Caide secures funding, Dan goes broke
