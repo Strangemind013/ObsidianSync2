@@ -26,9 +26,9 @@
 **Starting situation:**  Dan answers his father’s summons
 **Trigger:**  Senior staff are present, which is unusual
 **First approach:**  Dan explains the logic behind his actions, he believes he is justified
-**Complication:**  Vidal doesn’t listen. To him, his “initiative” is insubordination and must be punished
-**Response:**  
-**Turning point:**
+**Complication:**  Vidal doesn’t listen. To him, Dan’s initiative is insubordination and must be punished to put him in his place. He assigns him to stop the summer fires
+**Response:**  Dan seeks a private conversation so he can speak freely
+**Turning point:** Vidal refuses and sends him on his way (his things are packed) He leaves Dan a run-down pub in the middle of the city, as a parting gift.
 
 #### Decision and action
 **Options the character perceives:**  
