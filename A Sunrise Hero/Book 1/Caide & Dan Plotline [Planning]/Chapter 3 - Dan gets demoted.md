@@ -31,7 +31,7 @@
 **Turning point:** Vidal refuses and sends him on his way (his things are packed) He leaves Dan a run-down pub in the middle of the city, as a parting gift.
 
 #### Decision and action
-**Options the character perceives:**  
+**Options the character perceives:**  He can still pull off the grain plan if he manages his resources 
 **Cost or risk of each option:**  
 **Decision:**  
 **Action taken:**  

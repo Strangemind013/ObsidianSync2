@@ -31,11 +31,11 @@
 **Turning point:** Minister Shim begrudgingly agrees (will bite Dan in the ass later)
 
 #### Decision and action
-**Options the character perceives:**  Offer a legitimate transaction or strongarm with personal issue
-**Cost or risk of each option:**  Risk either overstepping his authority, or risk offending a powerful Minister
-**Decision:**  Forced to strongarm the minister under the guise of being helpful (I am but a humble servant)
-**Action taken:**  Agree to eliminate his embarrassing son (Murder for some granary permits? Hardly a fair trade, no?)
-**If the chapter breaks before this is completed, where it continues:**
+**Options the character perceives:**  He thinks he can wriggle his way out of this deal through a technicality
+**Cost or risk of each option:**  Powerful men do not take kindly to being manipulated or outsmarted
+**Decision:**  To kill Sweet-tooth or not
+**Action taken:**  
+**If the chapter breaks before this is completed, where it continues:** He mulls it over in the next scene, no conclusive decision
 
 #### Outcome and change
 **Practical result:**  Normal transaction fails. Shady deal succeeds.
