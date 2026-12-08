@@ -31,18 +31,18 @@
 **Turning point:** Vidal refuses and sends him on his way (his things are packed) He leaves Dan a run-down pub in the middle of the city, as a parting gift.
 
 #### Decision and action
-**Options the character perceives:**  He can still pull off the grain plan if he manages his resources 
-**Cost or risk of each option:**  
-**Decision:**  
+**Options the character perceives:**  He can still pull off the grain plan if he manages his resources wisely. Either that or he focuses on the impossible task of stopping the summer fires.
+**Cost or risk of each option:**  The grain plan has drained him considerably. He’s almost bankrupt. Not pushing through with it means he doesn’t recoup the initial costs. Stopping the summer fires forces him to go in without proper preparation, and wing it. He’s not used to that, he doesn’t even know where to begin.
+**Decision:**  He does as he’s told for now. He can further the grain plan slowly when he gets the cnace.
 **Action taken:**  
-**If the chapter breaks before this is completed, where it continues:**
+**If the chapter breaks before this is completed, where it continues:** Recruits Caide to lead, and contacts the warden for choice of prisoners.
 
 #### Outcome and change
-**Practical result:**  
-**Before to after:**  
-**Character interpretation:**  
-**Relationship effect:**  
-**Next consequence:**
+**Practical result:**  Everything he planned fails in his face. 
+**Before to after:**  Comfortable position to broke and in an impossible situation.
+**Character interpretation:**  He believes he’s just being tested. A trial of fire.
+**Relationship effect:**  Affection from Vidal to Dan is destroyed. Dan’s authority is stripped.
+**Next consequence:** 
 
 #### Reader knowledge and continuity
 **What the reader must understand:**  
