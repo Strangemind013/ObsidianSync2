@@ -23,9 +23,9 @@
 **Internal pressure or competing desire:**  Dan believes he is right, and couldn’t fathom that his actions could be interpreted otherwise.
 
 #### Causal sequence
-**Starting situation:**  
-**Trigger:**  
-**First approach:**  
+**Starting situation:**  Dan answers his father’s summons
+**Trigger:**  Senior staff are present, which is unusual
+**First approach:**  He explains the logic behind his actions
 **Complication:**  
 **Response:**  
 **Turning point:**
