@@ -25,8 +25,8 @@
 #### Causal sequence
 **Starting situation:**  Dan answers his father’s summons
 **Trigger:**  Senior staff are present, which is unusual
-**First approach:**  He explains the logic behind his actions
-**Complication:**  
+**First approach:**  Dan explains the logic behind his actions, he believes he is justified
+**Complication:**  Vidal doesn’t listen. To him, his “initiative” is insubordination and must be punished
 **Response:**  
 **Turning point:**
 
