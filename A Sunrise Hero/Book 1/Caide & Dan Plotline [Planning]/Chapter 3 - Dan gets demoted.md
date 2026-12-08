@@ -42,18 +42,19 @@
 **Before to after:**  Comfortable position to broke and in an impossible situation.
 **Character interpretation:**  He believes he’s just being tested. A trial of fire.
 **Relationship effect:**  Affection from Vidal to Dan is destroyed. Dan’s authority is stripped.
-**Next consequence:** 
+**Next consequence:** He has to get by without funding, and his father’s influence.
 
 #### Reader knowledge and continuity
-**What the reader must understand:**  
-**What the POV character knows or misunderstands:**  
-**What remains concealed and why the concealment is fair:**  
-**Earlier setup paid off:**  
-**Later event prepared:**  
-**Relevant worldbuilding or magic rules:**
+**What the reader must understand:**  The context of the Summer Fires. Vidal’s position in society, and by extension Dan. 
+**What the POV character knows or misunderstands:**  At first he believes he can reason himself out of this, since he has good intentions. It doesn’t make sense that his father couldn’t see it as well. In the end he concludes that his father is just testing him
+**What remains concealed and why the concealment is fair:**  His father isn’t testing him. He’s putting Dan in his place. Vidal believes that nobility, by birth, are the only ones mandated by heaven to rule.
+**Earlier setup paid off:**  Vidal and Dan’s working relationship.
+**Later event prepared:**  Their fallout. 
+**Relevant worldbuilding or magic rules:** Summer Fires, political system (Houses)
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
+2. House of Works | Convince Vidal to see his reasoning | Vidal strips him of powe
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
