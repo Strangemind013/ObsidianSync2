@@ -20,10 +20,10 @@
 #### Opposition and tension
 **External resistance:**  Hira and her questions,  starving people at the docks, Grin (for burning down the ship)
 **What the opposing character wants:**  Hira wants to know what it took Caide to secure the funds, starving people want access to the incoming ship and its cargo, Grin wants despair
-**Internal pressure or competing desire:** Caide wants to justify his action
+**Internal pressure or competing desire:** Caide wants to justify his actions without seeing its harmful effects / risks, wants to secure the jade, but not at the expense of others’ lives
 
 #### Causal sequence
-**Starting situation:**  
+**Starting situation:** 
 **Trigger:**  
 **First approach:**  
 **Complication:**  
