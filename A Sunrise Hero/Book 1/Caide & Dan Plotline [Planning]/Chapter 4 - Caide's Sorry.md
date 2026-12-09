@@ -1,6 +1,6 @@
 **Chapter number and working title:** Chapter 4 - Caide's Sorry  
-**POV:**  
-**Time and location:**  
+**POV:**  Caide
+**Time and location:**  Day | 
 **Essential characters:**  
 **Approximate word budget:**
 
