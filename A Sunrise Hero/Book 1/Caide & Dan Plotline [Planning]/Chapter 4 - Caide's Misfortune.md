@@ -6,21 +6,21 @@
 
 #### Purpose
 **Main contribution to the book:**  Reinforce Caide’s yearning for the arm and the consequences of getting the money for it, Introduce Hira and Miero, Grin’s first visible act in the story, Caide loses the jade
-**What would be lost if this chapter were removed:** Context between Caide 
+**What would be lost if this chapter were removed:** Context between Caide and Hira and Miero’s dynamic, losing a major setback for Caide that allows for future events to happen
 
 #### Character motivation
-**Immediate goal:**  
-**Underlying motive:**  
-**Stakes:**
+**Immediate goal:**  See that the prosthesis is going well, defend his decisions from Hira, secure the jade
+**Underlying motive:**  Caide wants reassurance that he did the right thing and that it’s worth it, wants his arm back ASAP
+**Stakes:** The jade (and all it took to get the money for it), Caide’s chance at wholeness
 
 #### Dramatic question
-**Question driving the chapter:**  
-**Answer or meaningful progress provided:**
+**Question driving the chapter:**  Will the progress on Caide’s prosthesis go as planned?
+**Answer or meaningful progress provided:** No, the jade sinks to the bottom of the Crescent
 
 #### Opposition and tension
-**External resistance:**  
-**What the opposing character wants:**  
-**Internal pressure or competing desire:**
+**External resistance:**  Hira and her questions,  starving people at the docks, Grin (for burning down the ship)
+**What the opposing character wants:**  Hira wants to know what it took Caide to secure the funds, starving people want access to the incoming ship and its cargo, Grin wants despair
+**Internal pressure or competing desire:** Caide wants to justify his action
 
 #### Causal sequence
 **Starting situation:**  
