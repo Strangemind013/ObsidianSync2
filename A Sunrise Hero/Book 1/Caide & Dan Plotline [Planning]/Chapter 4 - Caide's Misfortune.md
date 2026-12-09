@@ -9,7 +9,7 @@
 **What would be lost if this chapter were removed:** The arm would remain an abstract purchase; Hira and Miero would have less personal significance; Caide's debt would lack scrutiny; and his withdrawal before Dan recruits him would have no immediate cause.
 
 #### Character motivation
-**Immediate goal:** Confirm that the arm is nearly ready and collect the jade needed to finish it. In the workshop, obtain reassurance without having to defend how he acquired the money. At the docks, retrieve the marked crate before the ship is lost.  
+**Immediate goal:** Confirm that the arm is nearly ready. In the workshop, obtain reassurance without having to defend how he acquired the money. At the docks, retrieve the marked crate before the ship is lost.  
 **Underlying motive:** Recover everyday independence and his two-sword fighting style. He believes the restored arm will give him the capability and options to repay Dan and regain control of his life.  
 **Stakes:** Most of the three-thousand-mark investment, his hoped-for restoration, his already damaged friendship with Dan, and the lives of those involved in a dangerous retrieval. Hira also sees risks to secrecy and independence that he minimizes.
 
@@ -18,7 +18,7 @@
 **Answer or meaningful progress provided:** He confirms the prosthesis is nearly ready, but cannot recover the jade. His debt and the consequences of revealing himself remain after the expected reward sinks.
 
 #### Opposition and tension
-**External resistance:** Hira questions the funding and what Dan now knows. At the docks, hungry crowds and security complicate access; guards refuse to let a burning vessel endanger the wharves; fire and structural collapse defeat the retrieval.  
+**External resistance:** Hira questions the funding and what Dan now knows. At the docks, hungry crowds and security complicate access; Toku stops him from hopping on a boat; fire and structural collapse defeat the retrieval.  
 **What the opposing character wants:** Hira wants an honest understanding of Caide's obligations and the danger of disclosure, while protecting Miero's ordinary childhood and keeping him outside their secret life. The guards want to protect the docks. Toku and the porters want to survive rather than be spent on somebody else's cargo.  
 **Internal pressure or competing desire:** Caide wants Hira's reassurance while resenting her questions. He believes he controlled the deal with Dan and that two hands will make repayment manageable. He enjoys Miero's admiration but struggles to believe his present self deserves it. His urgency to recover the jade competes with the limits of what he can safely ask others to risk.
 
