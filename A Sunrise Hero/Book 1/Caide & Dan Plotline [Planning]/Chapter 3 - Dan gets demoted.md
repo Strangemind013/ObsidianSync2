@@ -54,22 +54,22 @@
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
-2. House of Works | Convince Vidal to see his reasoning | Vidal strips him of powe
+2. House of Works | Convince Vidal to see his reasoning | Vidal strips him of power and assigns him to stop summer fires | Dan is sent away and given a pub
 
 #### Closing beat
-**Final action, exchange, image, discovery, or unresolved development:**
+**Final action, exchange, image, discovery, or unresolved development:** Dan concludes that this is all a simple test that he must pass.
 
 #### One sentence summary
-Because [situation], [character] tries to [goal], but [opposition] forces them to [response], resulting in [change or consequence].
+Because of Dan’s initiative and proactive moves, Dan tries to lay out his plans to Vidal, but his father demotes Dan and forces him to stop the summer fires, resulting in his downfall and bankruptcy.
 
 #### Drafting readiness
-- [ ] I know why this chapter belongs here.
-- [ ] The immediate goal and personal motivation are clear.
-- [ ] The resistance specifically interferes with that goal.
-- [ ] Attempts and responses form a causal sequence.
-- [ ] The principal turning point and intended outcome are clear.
-- [ ] Something meaningful changes or advances.
-- [ ] Essential viewpoint knowledge and continuity are resolved.
-- [ ] I can summarise what happens through concrete actions and consequences.
+- [x] I know why this chapter belongs here.
+- [x] The immediate goal and personal motivation are clear.
+- [x] The resistance specifically interferes with that goal.
+- [x] Attempts and responses form a causal sequence.
+- [x] The principal turning point and intended outcome are clear.
+- [x] Something meaningful changes or advances.
+- [x] Essential viewpoint knowledge and continuity are resolved.
+- [x] I can summarise what happens through concrete actions and consequences.
 
 Companion reference: [[Chapter Planning Guide]]
