@@ -1,17 +1,3 @@
-Use [[Chapter Template]] to turn a rough chapter idea into a sequence you can draft. Copy the template into a chapter note, then answer its core fields in one or two sentences each. Expand the difficult parts as needed.
-
-The essential preparation is understanding why the chapter exists, what the character pursues, what interferes, how the situation turns, and what changes afterward. Exact dialogue, gestures, incidental discoveries, and some staging can emerge during drafting.
-
-#### Planning approach
-This template combines several published craft approaches:
-
-- **Scene and sequel:** Randy Ingermanson explains pursuit through goal, conflict, and setback, followed by reaction, dilemma, and decision. This helps connect events through character responses. [Writing the Perfect Scene](https://www.advancedfictionwriting.com/articles/writing-the-perfect-scene/)
-- **Story Grid:** The Five Commandments connect an inciting incident, progressive complications and a turning point, crisis, climax, and resolution. These help identify the pressure that leads to a consequential response. [The Five Commandments of Storytelling](https://storygrid.com/articles/five-commandments-of-storytelling)
-- **Scene questions:** K. M. Weiland uses a specific question and its answer to identify a scene's throughline. [A New Way to Think About Scene Structure](https://www.helpingwritersbecomeauthors.com/scene-structure/)
-- **Chapter pacing:** Writing Excuses discusses chapters as tools for pacing, emphasis, and transitions. A chapter may contain several scenes or interrupt a continuing scene. [Pacing With Chapters](https://writingexcuses.com/12-15-pacing-with-chapters/)
-
-The template is a practical synthesis. Use its fields to clarify the story rather than forcing every chapter to have the same rhythm. The neutral label “outcome” allows for victories, failures, discoveries, and unresolved problems.
-
 #### Chapter details
 **Chapter number and working title:** Use a descriptive title that helps locate the event. The final published chapter need not retain it.  
 **POV:** Identify whose experience and interpretation shape the chapter. A witness viewpoint can work, but give that person a reason to care. Harum can experience training through his own uncertainty and desire to help, even while Caide leads the session.  
