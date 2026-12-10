@@ -25,7 +25,7 @@
 #### Causal sequence
 **Starting situation:** Feeling guilt about fleecing Dan, eager to get the prosthesis and start paying him back
 **Trigger:**  Hira points out the risks of revealing himself as a sage
-**First approach:**  
+**First approach:**  Caide tries to justify himself
 **Complication:**  
 **Response:**  
 **Turning point:**
