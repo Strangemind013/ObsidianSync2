@@ -23,8 +23,8 @@
 **Internal pressure or competing desire:** Caide wants to justify his actions without seeing its harmful effects / risks, wants to secure the jade, but not at the expense of others’ lives
 
 #### Causal sequence
-**Starting situation:** 
-**Trigger:**  
+**Starting situation:** Feeling guilt about fleecing Dan, eager to get the prosthesis and start paying him back
+**Trigger:**  Hira points out the risks of revealing himself as a sage
 **First approach:**  
 **Complication:**  
 **Response:**  
