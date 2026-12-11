@@ -3,3 +3,12 @@
 - Noong bata ka, kahit pagmumura lang ang punchline sa joke bentang benta na. Kaya din siguro nahalal si Duterte
 - anything a guy says after being rejected sounds like a threat
 - commercial ng napkin
+- [Pari bit, about a minor mistake]
+  - “Mapapatawad kaya siya ni Lord sa pagkakasala niya? Ako kasi hindi”
+  - “Di kaya ng limang Hail Mary yan men, pag kinumpisal mo. Isipin mo:”
+  - “When was your last confession?”
+  - “…Minsan father pinagnanasaan ko po yung katrabaho ko. Parang gusto ko po siya kabayuhin.”
+  - “Aah, ganoon ba. Sige magdasal ka ng limang-”
+  - “Ay tsaka po pala [minor mistake]”
+  - Nako ineng di pede yan dito. Try mo sa tapat, may [Minor Religious Faction] don, baka sila mapapatawad ka.
+  
