@@ -26,23 +26,23 @@
 **Starting situation:** Feeling guilt about fleecing Dan, eager to get the prosthesis and start paying him back
 **Trigger:**  Hira points out the risks of revealing himself as a sage
 **First approach:**  Caide tries to justify himself
-**Complication:**  
-**Response:**  
-**Turning point:**
+**Complication:**  Jade will take some time to arrive
+**Response:**  Caide volunteers to retrieve it himself
+**Turning point:** The ship sinks at port
 
 #### Decision and action
-**Options the character perceives:**  
-**Cost or risk of each option:**  
+**Options the character perceives:**  He’s hopeless
+**Cost or risk of each option:**  Without options, he risks losing the will to carry on
 **Decision:**  
 **Action taken:**  
-**If the chapter breaks before this is completed, where it continues:**
+**If the chapter breaks before this is completed, where it continues:** It continues when Dan recruits him to lead the Smokesons next chapter
 
 #### Outcome and change
-**Practical result:**  
-**Before to after:**  
-**Character interpretation:**  
-**Relationship effect:**  
-**Next consequence:**
+**Practical result:**  The prospect of having a prosthesis falls through
+**Before to after:**  Hope to despair
+**Character interpretation:**  He doesn’t deserve to get what he wants. This is penance for his since
+**Relationship effect:**  He’s withdrawn and depressed
+**Next consequence:** It takes some convincing, but it allows him to become leader of the Smokesons
 
 #### Reader knowledge and continuity
 **What the reader must understand:**  
