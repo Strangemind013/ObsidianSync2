@@ -45,7 +45,7 @@
 **Next consequence:** It takes some convincing, but it allows him to become leader of the Smokesons
 
 #### Reader knowledge and continuity
-**What the reader must understand:**  
+**What the reader must understand:**  The im
 **What the POV character knows or misunderstands:**  
 **What remains concealed and why the concealment is fair:**  
 **Earlier setup paid off:**  
