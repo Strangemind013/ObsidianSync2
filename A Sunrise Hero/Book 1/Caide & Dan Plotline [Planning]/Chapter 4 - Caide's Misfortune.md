@@ -46,14 +46,16 @@
 
 #### Reader knowledge and continuity
 **What the reader must understand:**  The implications and consequences of Caide getting the prosthesis and how desperately he wants it
-**What the POV character knows or misunderstands:**  
-**What remains concealed and why the concealment is fair:**  
-**Earlier setup paid off:**  
-**Later event prepared:**  
-**Relevant worldbuilding or magic rules:**
+**What the POV character knows or misunderstands:**  He thinks getting the prosthesis will make him fulfilled
+**What remains concealed and why the concealment is fair:**  Getting the prosthesis means losing his sagecraft
+**Earlier setup paid off:**  His coercion of Dan for the money. 
+**Later event prepared:**  His betrayal of the smokesons for the jade
+**Relevant worldbuilding or magic rules:** Sagecraft and its rules
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
+2. Hira’s home | Check prosthesis status | Shipping | Caide volunteers to fetch the jade
+3. Docks | Retrieve the jade | Impending riots | Ship is burning
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
