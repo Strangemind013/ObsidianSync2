@@ -55,22 +55,23 @@
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
 2. Hira’s home | Check prosthesis status | Shipping | Caide volunteers to fetch the jade
-3. Docks | Retrieve the jade | Impending riots | Ship is burning
+3. Docks | Retrieve the jade | Impending riots | Ship is burning, no dice
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
+Caide watches his hopes of becoming whole again sink to the bottom of the river, glimse of Grin on the ship
 
 #### One sentence summary
-Because [situation], [character] tries to [goal], but [opposition] forces them to [response], resulting in [change or consequence].
+Because Hira informs Caide that the jade will take time to arrive, Caide tries to rush the process and retrieves it himself, but the burning ship forces him to look for a way to meet the ship, resulting in nothing, he failed and the ship sinks along with his jade.
 
 #### Drafting readiness
-- [ ] I know why this chapter belongs here.
-- [ ] The immediate goal and personal motivation are clear.
-- [ ] The resistance specifically interferes with that goal.
-- [ ] Attempts and responses form a causal sequence.
-- [ ] The principal turning point and intended outcome are clear.
-- [ ] Something meaningful changes or advances.
-- [ ] Essential viewpoint knowledge and continuity are resolved.
-- [ ] I can summarise what happens through concrete actions and consequences.
+- [x] I know why this chapter belongs here.
+- [x] The immediate goal and personal motivation are clear.
+- [x] The resistance specifically interferes with that goal.
+- [x] Attempts and responses form a causal sequence.
+- [x] The principal turning point and intended outcome are clear.
+- [x] Something meaningful changes or advances.
+- [x] Essential viewpoint knowledge and continuity are resolved.
+- [x] I can summarise what happens through concrete actions and consequences.
 
 Companion reference: [[Chapter Planning Guide]]
