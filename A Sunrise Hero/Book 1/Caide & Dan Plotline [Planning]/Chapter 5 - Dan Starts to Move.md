@@ -1,5 +1,5 @@
 **Chapter number and working title:** Chapter 5 - Dan Starts to Move  
-**POV:**  
+**POV:**  Dan
 **Time and location:**  
 **Essential characters:**  
 **Approximate word budget:**
