@@ -9,7 +9,7 @@
 **What would be lost if this chapter were removed:** Hints at future moves. Cohesion on how Caide got involved, and how they resolved his past betrayal. 
 
 #### Character motivation
-**Immediate goal:**  
+**Immediate goal:**  Assess Dan’s current status and make adjustments, bring Caide into the fold
 **Underlying motive:**  
 **Stakes:**
 
