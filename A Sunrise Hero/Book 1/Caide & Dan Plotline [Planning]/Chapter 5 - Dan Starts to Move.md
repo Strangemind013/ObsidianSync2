@@ -1,6 +1,6 @@
 **Chapter number and working title:** Chapter 5 - Dan Starts to Move  
 **POV:**  Dan
-**Time and location:**  
+**Time and location:**  Snowdrop Garden | The Fool’s Mug
 **Essential characters:**  
 **Approximate word budget:**
 
