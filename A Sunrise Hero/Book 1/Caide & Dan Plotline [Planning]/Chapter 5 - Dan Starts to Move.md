@@ -1,12 +1,12 @@
 **Chapter number and working title:** Chapter 5 - Dan Starts to Move  
 **POV:**  Dan
 **Time and location:**  Snowdrop Garden | The Fool’s Mug
-**Essential characters:**  
-**Approximate word budget:**
+**Essential characters:**  Dan, Ruha, Caide
+**Approximate word budget:** 2600
 
 #### Purpose
-**Main contribution to the book:**  
-**What would be lost if this chapter were removed:**
+**Main contribution to the book:**  React to Dan’s demotion, make plans to do the impossible, get Caide involved
+**What would be lost if this chapter were removed:** Hints at future moves. Cohesion on how Caide got involved, and how they resolved his past betrayal. 
 
 #### Character motivation
 **Immediate goal:**  
