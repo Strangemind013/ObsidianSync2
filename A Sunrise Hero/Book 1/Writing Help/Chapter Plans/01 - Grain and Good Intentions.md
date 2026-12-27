@@ -9,7 +9,7 @@
 **Approximate word budget:** 3,200 words, provisional; the whole-book allocation is not fixed.
 
 #### Purpose
-**Main contribution to the book:** Show Dan's administrative talent, sincere loyalty, private resources, and mistaken belief that usefulness will earn sonship.  
+**Main contribution to the book:** Show Dan's administrative talent, sincere loyalty, private resources, and mistaken belief that usefulness will earn sonship. Demonstrate his silver t0ngue (Egoless conversation).
 **What would be lost if this chapter were removed:** His later punishment would lack a concrete action to punish and an emotional expectation to betray.
 
 #### Character motivation
