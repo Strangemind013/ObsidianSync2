@@ -10,8 +10,8 @@
 
 #### Character motivation
 **Immediate goal:**  Assess Dan’s current status and make adjustments, bring Caide into the fold
-**Underlying motive:**  
-**Stakes:**
+**Underlying motive:**  Dan wants to get back to his father’s good graces by proving himself useful by accomplishing this seemingly impossible task.  He wants to resolve things with Caide.
+**Stakes:** His father’s affection and his place by his side. Caide’s friendship.
 
 #### Dramatic question
 **Question driving the chapter:**  
