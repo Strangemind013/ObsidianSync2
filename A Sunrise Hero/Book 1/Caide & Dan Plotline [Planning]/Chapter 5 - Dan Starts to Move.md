@@ -3,7 +3,7 @@
 **Time and location:**  Snowdrop Garden | The Fool’s Mug
 **Essential characters:**  Dan, Ruha, Caide
 **Approximate word budget:** 2600
-**The Angle:** WTF is wrong with Ruha? WTF is wrong with Caide? 
+**The Angle:** WTF is wrong with Ruha? WTF is wrong with Caide? Has he unknowingly been treating people like shit? He doubts that he’s a good person.
 
 #### Purpose
 **Main contribution to the book:**  React to Dan’s demotion, make plans to do the impossible, get Caide involved
@@ -32,16 +32,16 @@
 **Turning point:** They set aside their misconceptions.
 
 #### Decision and action
-**Options the character perceives:**  
-**Cost or risk of each option:**  
-**Decision:**  
+**Options the character perceives:** Dan thinks now that Caide’s on board, everything will go according to plan.
+**Cost or risk of each option:**  Failure.
+**Decision:**  Follow his plan (unstated to the reader)
 **Action taken:**  
-**If the chapter breaks before this is completed, where it continues:**
+**If the chapter breaks before this is completed, where it continues:** Continues in the next chapter that shows them recruiting prisoners.
 
 #### Outcome and change
-**Practical result:**  
-**Before to after:**  
-**Character interpretation:**  
+**Practical result:**  Dan still doesn’t understand what Ruha truly wants. He successfully mends his friendship with Caide, and gets him on board his plans.
+**Before to after:**  Still bankrupt, but enlists Caide to help.
+**Character interpretation:**  He believes that with proper planning and execution, he can 
 **Relationship effect:**  
 **Next consequence:**
 
