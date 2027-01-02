@@ -24,9 +24,9 @@
 **Internal pressure or competing desire:** Dan wants to be a legitimate spouse to Ruha, Dan wants his friendship with Caide to continue and doesn’t understand that Caide might expect hostility
 
 #### Causal sequence
-**Starting situation:**  After getting banished by 
-**Trigger:**  
-**First approach:**  
+**Starting situation:**  After getting banished by Vidal, he takes stock of his assets. He discusses this with Ruha at Snowdrop garden where they usually meet.
+**Trigger:**  Dan is severely underfunded after his personal funds got tied up in grain orders, as well as Caide’s little stunt. Not to mention the impossibility of his tasks.
+**First approach:**  He has parts of his plan already underway. One important aspect, however, is getting Caide on board. 
 **Complication:**  
 **Response:**  
 **Turning point:**
