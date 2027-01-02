@@ -41,13 +41,13 @@
 #### Outcome and change
 **Practical result:**  Dan still doesn’t understand what Ruha truly wants. He successfully mends his friendship with Caide, and gets him on board his plans.
 **Before to after:**  Still bankrupt, but enlists Caide to help.
-**Character interpretation:**  He believes that with proper planning and execution, he can 
-**Relationship effect:**  
-**Next consequence:**
+**Character interpretation:**  He believes that with proper planning and execution, he can pull off the impossible. And in doing so, he can earn back his father’s good favor (he’s wrong)
+**Relationship effect:**  Growing frustration from Ruha, Trust is mended with Caide.
+**Next consequence:** Their restored partnership allows the plot to move forward by having the plan continue.
 
 #### Reader knowledge and continuity
-**What the reader must understand:**  
-**What the POV character knows or misunderstands:**  
+**What the reader must understand:**  Ruha loves Dan for what he is already, and wants Dan to look at her now and not so much to the future. Caide’s decisions are his own. Their friendship survives, with some cracks. 
+**What the POV character knows or misunderstands:**  Dan thinks that he can only be with Ruha when he becomes nobility, not seeing that they’re together now. Dan doesn’t understand that Caide is afraid of retalation, since he’s forgiven him already in his mind.
 **What remains concealed and why the concealment is fair:**  
 **Earlier setup paid off:**  
 **Later event prepared:**  
