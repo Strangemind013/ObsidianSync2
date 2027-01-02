@@ -27,9 +27,9 @@
 **Starting situation:**  After getting banished by Vidal, he takes stock of his assets. He discusses this with Ruha at Snowdrop garden where they usually meet.
 **Trigger:**  Dan is severely underfunded after his personal funds got tied up in grain orders, as well as Caide’s little stunt. Not to mention the impossibility of his tasks.
 **First approach:**  He has parts of his plan already underway. One important aspect, however, is getting Caide on board. 
-**Complication:**  
-**Response:**  
-**Turning point:**
+**Complication:**  Caide thinks Dan is jerking him around, or planning something hostile. He’s defensive and wary. Dan is confused by this.
+**Response:**  Dan forgives him, then Caide apologizes and agrees to help.
+**Turning point:** They set aside their misconceptions.
 
 #### Decision and action
 **Options the character perceives:**  
