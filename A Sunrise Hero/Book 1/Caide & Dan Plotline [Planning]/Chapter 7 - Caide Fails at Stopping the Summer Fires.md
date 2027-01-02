@@ -3,6 +3,7 @@
 **Time and location:**  
 **Essential characters:**  
 **Approximate word budget:**
+**The Angle:** 
 
 #### Purpose
 **Main contribution to the book:**  

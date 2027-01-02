@@ -3,7 +3,7 @@
 **Time and location:**  Snowdrop Garden | The Fool’s Mug
 **Essential characters:**  Dan, Ruha, Caide
 **Approximate word budget:** 2600
-**The Angle:** 
+**The Angle:** WTF is wrong with Ruha? WTF is wrong with Caide? 
 
 #### Purpose
 **Main contribution to the book:**  React to Dan’s demotion, make plans to do the impossible, get Caide involved
@@ -19,12 +19,12 @@
 **Answer or meaningful progress provided:** We see the beginnings of his plan being put into motion, as well as Caide agreeing to go along with his plans.
 
 #### Opposition and tension
-**External resistance:**  
-**What the opposing character wants:**  
-**Internal pressure or competing desire:**
+**External resistance:** Ruha’s getting impatient (She’s frustrated at Dan’s priorities) Caide’s getting defiant (Dan doesn’t get where he’s coming from. He thinks he’s the victim here, which he is)
+**What the opposing character wants:**  Ruha wants Dan to live in the moment, Caide is being defensive
+**Internal pressure or competing desire:** Dan wants to be a legitimate spouse to Ruha, Dan wants his friendship with Caide to continue and doesn’t understand that Caide might expect hostility
 
 #### Causal sequence
-**Starting situation:**  
+**Starting situation:**  After getting banished by 
 **Trigger:**  
 **First approach:**  
 **Complication:**  

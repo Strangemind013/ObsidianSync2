@@ -3,6 +3,7 @@
 **Time and location:**  Day - Hira’s home | Dawn - Meroun docks
 **Essential characters:**  Caide, Hira, Miero, Toku, porters, city guards, dock merchants, starving people
 **Approximate word budget:** 3300
+**The Angle:** 
 
 #### Purpose
 **Main contribution to the book:**  Reinforce Caide’s yearning for the arm and the consequences of getting the money for it, Introduce Hira and Miero, Grin’s first visible act in the story, Caide loses the jade

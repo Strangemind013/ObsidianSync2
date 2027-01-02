@@ -3,6 +3,7 @@
 **Time and location:**  Meroun, Shim Estate, Snowdrop Garden
 **Essential characters:**  Dan, Minister Shim, Ruha Iraga (Unnamed)
 **Approximate word budget:** 2800
+**The Angle:** 
 
 #### Purpose
 **Main contribution to the book:**  Connect the reader to Dan

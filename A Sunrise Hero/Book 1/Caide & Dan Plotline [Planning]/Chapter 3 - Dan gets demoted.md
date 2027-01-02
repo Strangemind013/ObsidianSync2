@@ -3,6 +3,7 @@
 **Time and location:**  Ahora Estate
 **Essential characters:**  Dan, Vidal, House of Works senior staff
 **Approximate word budget:** 3000
+**The Angle:** 
 
 #### Purpose
 **Main contribution to the book:**  Dan’s inciting incident

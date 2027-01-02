@@ -3,6 +3,7 @@
 **Time and location:**  Evening, somewhere
 **Essential characters:**  Recruit, Caide, enemy sage, rest of the Disavowed
 **Approximate word budget:** 2000
+**The Angle:** 
 
 #### Purpose
 **Main contribution to the book:** Show Caide, the Sunriser, in his prime to highlight his downfall in future chapters. Show the status quo about sages

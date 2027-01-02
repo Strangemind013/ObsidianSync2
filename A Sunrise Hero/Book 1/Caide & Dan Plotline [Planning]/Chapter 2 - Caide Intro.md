@@ -3,6 +3,7 @@
 **Time and location:**  Caide’s room, Teahouse, Sketchy alley in Meroun
 **Essential characters:**  Caide, Dan, goons, NPCs
 **Approximate word budget:** 3000
+**The Angle:** 
 
 #### Purpose
 **Main contribution to the book:**  Introduce Caide
