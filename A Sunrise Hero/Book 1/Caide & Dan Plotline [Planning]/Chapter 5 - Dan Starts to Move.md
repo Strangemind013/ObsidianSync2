@@ -48,13 +48,14 @@
 #### Reader knowledge and continuity
 **What the reader must understand:**  Ruha loves Dan for what he is already, and wants Dan to look at her now and not so much to the future. Caide’s decisions are his own. Their friendship survives, with some cracks. 
 **What the POV character knows or misunderstands:**  Dan thinks that he can only be with Ruha when he becomes nobility, not seeing that they’re together now. Dan doesn’t understand that Caide is afraid of retalation, since he’s forgiven him already in his mind.
-**What remains concealed and why the concealment is fair:**  
-**Earlier setup paid off:**  
-**Later event prepared:**  
-**Relevant worldbuilding or magic rules:**
+**What remains concealed and why the concealment is fair:**  N/A
+**Earlier setup paid off:**  The dynamics between Dan & Ruha, and Dan & Caide are fleshed out. We also see Dan preparing for the impossible task assigned to him on a previous chapter. 
+**Later event prepared:**  Smokesons recruitment, their resistance against Grin’s plans, which results in their conflict. 
+**Relevant worldbuilding or magic rules:** Nothing that hasn’t been shown before
 
 #### Scene list
 1. **Location:** | **Objective:** | **Resistance:** | **Outcome:**
+2. Snowdrop Garden | Assess his status | Ruha’s frustrations | 
 
 #### Closing beat
 **Final action, exchange, image, discovery, or unresolved development:**
