@@ -3,6 +3,7 @@
 **Time and location:**  Snowdrop Garden | The Fool’s Mug
 **Essential characters:**  Dan, Ruha, Caide
 **Approximate word budget:** 2600
+**The Angle:** 
 
 #### Purpose
 **Main contribution to the book:**  React to Dan’s demotion, make plans to do the impossible, get Caide involved
@@ -14,8 +15,8 @@
 **Stakes:** His father’s affection and his place by his side. Caide’s friendship.
 
 #### Dramatic question
-**Question driving the chapter:**  
-**Answer or meaningful progress provided:**
+**Question driving the chapter:**  Can Dan put a plan into motion to stop the summer fires? Can he recruit Caide to help him?
+**Answer or meaningful progress provided:** We see the beginnings of his plan being put into motion, as well as Caide agreeing to go along with his plans.
 
 #### Opposition and tension
 **External resistance:**  
